@@ -15,6 +15,7 @@
 - 交付：付费 PDF 不进仓库、不进 `public`；交付方式见 `项目指南.md` §8.7。
 - 打赏：先用占位图 `app/public/donate-qr-placeholder.svg`，拿到真实收款码后替换。
 - 仓库：<https://github.com/142857110823/salam-desk>。
+- 线上：<https://142857110823.github.io/salam-desk/>（GitHub Pages，Actions 部署）。
 - 部署：`.github/workflows/deploy.yml` 会在推送 `main` 后执行检查并部署 GitHub Pages。
 
 ## 中间三页预览规则
