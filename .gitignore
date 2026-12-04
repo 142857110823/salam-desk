@@ -1,0 +1,30 @@
+# dependencies
+node_modules/
+app/node_modules/
+
+# build output
+dist/
+app/dist/
+
+# local environment (never commit keys)
+.env
+.env.*
+!.env.example
+app/.env
+app/.env.*
+
+# temporary artifacts
+_tmp/
+_tmp_qa/
+_tmp_content/
+_tmp_scan_pdfs.py
+content/catalog-source.json
+*.log
+
+# OS / editor / tooling
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.screenshots/
+.workbuddy/

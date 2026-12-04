@@ -1,0 +1,225 @@
+{
+  "version": 1,
+  "currency": "SAR",
+  "defaultPriceSar": 4.9,
+  "fallbackCategory": "classics",
+  "checkoutUrls": {},
+  "categories": {
+    "classics": {
+      "zh": "经典古籍",
+      "ar": "كلاسيكيات الطب الصيني",
+      "en": "Chinese Medical Classics"
+    },
+    "formulary": {
+      "zh": "方书与验方",
+      "ar": "كتب الوصفات",
+      "en": "Formularies & Remedies"
+    },
+    "herbs": {
+      "zh": "本草与图谱",
+      "ar": "الأعشاب والأطالس",
+      "en": "Herbs & Atlases"
+    },
+    "acupuncture": {
+      "zh": "针灸",
+      "ar": "الإبر الصينية",
+      "en": "Acupuncture"
+    }
+  },
+  "exclude": [
+    {
+      "match": ["术方玄学"],
+      "reason": "宗教/玄学内容，按 P1 2026-12-04 决定暂不上架"
+    },
+    {
+      "match": ["鲁班书"],
+      "reason": "民间法术内容，暂不上架"
+    },
+    {
+      "match": ["奇门遁甲"],
+      "reason": "占卜内容，暂不上架"
+    },
+    {
+      "match": ["生活秘术"],
+      "reason": "民间秘术内容，暂不上架"
+    },
+    {
+      "match": ["千金药酒方"],
+      "reason": "含药酒（酒精）内容，不符合沙特市场红线"
+    },
+    {
+      "match": ["鬼门十三针法"],
+      "reason": "含祝由/迷信内容，需人工复核后再定"
+    }
+  ],
+  "bundles": [
+    {
+      "id": "bundle-qianjia-miaofang",
+      "titleZh": "千家妙方（上下册）",
+      "titleAr": "وصفات من ألف بيت (المجلدان الأول والثاني)",
+      "titleEn": "Remedies from a Thousand Households (Vol. 1–2)",
+      "descAr": "مجلدان يجمعان وصفات منزلية مجربة، ويُسلَّمان في ملف PDF واحد.",
+      "descEn": "Two volumes of tested household remedies, delivered as one PDF set.",
+      "members": ["千家妙方（上册）", "千家妙方（下册）"],
+      "categoryKey": "formulary",
+      "priceSar": 4.9
+    },
+    {
+      "id": "bundle-huangdi-neijing",
+      "titleZh": "黄帝内经（素问 + 灵枢）",
+      "titleAr": "كتاب الإمبراطور الأصفر الداخلي (سو ون + لينغ شو)",
+      "titleEn": "The Yellow Emperor's Inner Canon (Su Wen + Ling Shu)",
+      "descAr": "الجزءان النظري والعملي من كتاب الإمبراطور الأصفر الداخلي في ملف PDF واحد.",
+      "descEn": "The theoretical and practical parts of the Yellow Emperor's Inner Canon in one PDF set.",
+      "members": ["黄帝内经素问", "灵枢经"],
+      "categoryKey": "classics",
+      "priceSar": 4.9
+    }
+  ],
+  "items": {
+    "华佗秘方集卷": {
+      "titleZh": "华佗秘方集卷",
+      "titleAr": "«مخطوطة هوا تو» — مجموعة الوصفات",
+      "titleEn": "Hua Tuo Manuscript: Collected Remedies",
+      "descAr": "مخطوطة صينية بخط اليد تُنسب إلى الطبيب هوا تو، وتضم مجموعة واسعة من الوصفات الطبية التقليدية.",
+      "descEn": "A handwritten Chinese manuscript attributed to the physician Hua Tuo, containing a broad collection of traditional remedies.",
+      "categoryKey": "formulary"
+    },
+    "祖传方300例": {
+      "titleZh": "祖传方300例",
+      "titleAr": "٣٠٠ وصفة متوارثة",
+      "titleEn": "300 Hereditary Remedies",
+      "descAr": "ثلاثمائة وصفة طبية تناقلها جيل بعد جيل في عائلة طبيب صيني، مع تفاصيل المكونات وطريقة الإعداد.",
+      "descEn": "Three hundred remedies passed down through generations of a Chinese medical family, with ingredients and preparation notes.",
+      "categoryKey": "formulary"
+    },
+    "秘传跌打药方": {
+      "titleZh": "秘传跌打药方",
+      "titleAr": "وصفات متوارثة لإصابات الكدمات",
+      "titleEn": "Hereditary Remedies for Bruises and Injuries",
+      "descAr": "مجموعة وصفات تقليدية مكتوبة بخط اليد لعلاج الكدمات والالتواءات والإصابات الخارجية.",
+      "descEn": "A handwritten collection of traditional remedies for bruises, sprains, and external injuries.",
+      "categoryKey": "formulary"
+    },
+    "中草药彩色图谱": {
+      "titleZh": "中草药彩色图谱（白金珍藏版）",
+      "titleAr": "أطلس النباتات الطبية الصينية بالألوان — النسخة الفاخرة",
+      "titleEn": "Illustrated Atlas of Chinese Medicinal Plants — Deluxe Edition",
+      "descAr": "أطلس مصور بالألوان يقع في أكثر من ألف صفحة، يعرض صور الأعشاب الطبية الصينية وأسمائها وخصائصها.",
+      "descEn": "A full-color atlas of more than a thousand pages covering Chinese medicinal herbs, their names, and characteristics.",
+      "categoryKey": "herbs"
+    },
+    "千家妙方（上册）": {
+      "titleZh": "千家妙方（上册）",
+      "titleAr": "وصفات من ألف بيت — المجلد الأول",
+      "titleEn": "Remedies from a Thousand Households — Volume 1",
+      "categoryKey": "formulary"
+    },
+    "千家妙方（下册）": {
+      "titleZh": "千家妙方（下册）",
+      "titleAr": "وصفات من ألف بيت — المجلد الثاني",
+      "titleEn": "Remedies from a Thousand Households — Volume 2",
+      "categoryKey": "formulary"
+    },
+    "古籍金匮要略": {
+      "titleAr": "«الصندوق الذهبي» — نسخة قديمة",
+      "titleEn": "The Golden Cabinet — Ancient Edition",
+      "descAr": "نسخة قديمة من كتاب «الصندوق الذهبي»، أحد أهم النصوص الكلاسيكية في الطب الصيني التقليدي.",
+      "descEn": "An ancient edition of The Golden Cabinet, one of the core classics of traditional Chinese medicine.",
+      "categoryKey": "classics"
+    },
+    "各科药方": {
+      "titleAr": "وصفات لمختلف الأعراض",
+      "titleEn": "Remedies Across Medical Branches",
+      "descAr": "تجميع لوصفات طبية تقليدية موزعة على عدة فروع، مع المكونات والجرعات.",
+      "descEn": "A compilation of traditional remedies across several branches, with ingredients and dosages.",
+      "categoryKey": "formulary"
+    },
+    "大清中医秘方名方": {
+      "titleAr": "وصفات مشهورة من عهد أسرة تشينغ",
+      "titleEn": "Famous Remedies of the Qing Dynasty",
+      "descAr": "مجموعة وصفات طبية مشهورة دُوّنت في عهد أسرة تشينغ، مع شرح لمكوناتها.",
+      "descEn": "A collection of well-known remedies recorded during the Qing dynasty, with notes on their ingredients.",
+      "categoryKey": "formulary"
+    },
+    "小儿药证直诀": {
+      "titleAr": "دليل أدوية الأطفال وعلامات الأمراض",
+      "titleEn": "Direct Guide to Pediatric Medicines and Symptoms",
+      "descAr": "نص كلاسيكي يتناول أدوية الأطفال وعلامات الأمراض عند الصغار.",
+      "descEn": "A classic text on pediatric medicines and the signs of illness in children.",
+      "categoryKey": "classics"
+    },
+    "中草药方选编": {
+      "titleZh": "中草药方选编（扫描版）",
+      "titleAr": "مختارات من وصفات الأعشاب الطبية — نسخة ممسوحة",
+      "titleEn": "Selected Herbal Remedies — Scanned Edition",
+      "descAr": "نسخة ممسوحة ضوئيًا من مختارات وصفات الأعشاب الطبية الصينية.",
+      "descEn": "A scanned edition of selected Chinese herbal remedy formulas.",
+      "categoryKey": "formulary"
+    },
+    "新刊黄帝内经灵枢": {
+      "titleZh": "新刊黄帝内经灵枢（明刊本）",
+      "titleAr": "«لينغ شو» من كتاب الإمبراطور الأصفر — نسخة من عهد أسرة مينغ",
+      "titleEn": "Ling Shu — Ming Dynasty Edition",
+      "descAr": "نسخة من عهد أسرة مينغ من «لينغ شو»، الجزء العملي من كتاب الإمبراطور الأصفر الداخلي.",
+      "descEn": "A Ming-dynasty edition of the Ling Shu, the practical half of the Yellow Emperor's Inner Canon.",
+      "categoryKey": "classics"
+    },
+    "注解伤寒论": {
+      "titleAr": "«رسالة الحمى الباردة» مع شرح",
+      "titleEn": "Treatise on Cold Damage — Annotated",
+      "descAr": "نص «رسالة الحمى الباردة» مع شرح تفصيلي للمصطلحات والوصفات.",
+      "descEn": "The Treatise on Cold Damage with detailed annotations on terminology and formulas.",
+      "categoryKey": "classics"
+    },
+    "海上仙方": {
+      "titleAr": "وصفات بحرية مجربة",
+      "titleEn": "Sea Remedies",
+      "descAr": "مجموعة وصفات طبية تقليدية عُرفت باسم «وصفات البحر»، مكتوبة بلغة مختصرة.",
+      "descEn": "A collection of traditional remedies known as the sea formulas, written in concise language.",
+      "categoryKey": "formulary"
+    },
+    "神农本草经": {
+      "titleAr": "«بين تساو جينغ» — كتاب الأعشاب لشين نونغ",
+      "titleEn": "Shennong Bencao Jing — The Divine Farmer's Materia Medica",
+      "descAr": "أقدم كتاب صيني معروف في علم الأعشاب، يصنف النباتات والمعادن حسب خصائصها.",
+      "descEn": "The earliest known Chinese materia medica, classifying plants and minerals by their properties.",
+      "categoryKey": "herbs"
+    },
+    "金匮要略方论": {
+      "titleAr": "«الصندوق الذهبي» — رسائل الوصفات",
+      "titleEn": "The Golden Cabinet — Formula Discourses",
+      "descAr": "نص كلاسيكي في الوصفات الداخلية، يُعد مرجعًا أساسيًا في الطب الصيني التقليدي.",
+      "descEn": "A classic text on internal medicine formulas and a foundational reference in traditional Chinese medicine.",
+      "categoryKey": "classics"
+    },
+    "针灸择要": {
+      "titleAr": "مختارات في الإبر الصينية",
+      "titleEn": "Essentials of Acupuncture",
+      "descAr": "خلاصة مختصرة في الإبر الصينية والمواقع والطرق الأساسية.",
+      "descEn": "A concise summary of acupuncture points, locations, and core techniques.",
+      "categoryKey": "acupuncture"
+    },
+    "验方辑要": {
+      "titleAr": "خلاصة الوصفات المجربة",
+      "titleEn": "Compendium of Tested Remedies",
+      "descAr": "تجميع لوصفات مجربة في أمراض متعددة، مع ملاحظات عن الإعداد.",
+      "descEn": "A compilation of tested remedies for various conditions, with preparation notes.",
+      "categoryKey": "formulary"
+    },
+    "黄帝内经素问": {
+      "titleAr": "«سو ون» — كتاب الإمبراطور الأصفر الداخلي",
+      "titleEn": "Su Wen — The Yellow Emperor's Inner Canon",
+      "descAr": "الجزء النظري من كتاب الإمبراطور الأصفر الداخلي، ويتناول المبادئ العامة للطب الصيني.",
+      "descEn": "The theoretical part of the Yellow Emperor's Inner Canon, covering the general principles of Chinese medicine.",
+      "categoryKey": "classics"
+    },
+    "灵枢经": {
+      "titleAr": "«لينغ شو» — كتاب الإمبراطور الأصفر الداخلي",
+      "titleEn": "Ling Shu — The Yellow Emperor's Inner Canon",
+      "descAr": "الجزء الثاني من كتاب الإمبراطور الأصفر الداخلي، ويتناول الإبر والقنوات والوظائف الحيوية.",
+      "descEn": "The second part of the Yellow Emperor's Inner Canon, covering acupuncture, channels, and vital functions.",
+      "categoryKey": "classics"
+    }
+  }
+}

@@ -1,0 +1,1026 @@
+{
+  "generatedAt": "2026-12-04T10:46:13.844340+00:00",
+  "currency": "SAR",
+  "defaultPriceSar": 4.9,
+  "total": 22,
+  "items": [
+    {
+      "id": "9baf7c7dd6d3",
+      "kind": "book",
+      "status": "published",
+      "title": {
+        "zh": "针灸择要",
+        "ar": "مختارات في الإبر الصينية",
+        "en": "Essentials of Acupuncture"
+      },
+      "desc": {
+        "ar": "خلاصة مختصرة في الإبر الصينية والمواقع والطرق الأساسية.",
+        "en": "A concise summary of acupuncture points, locations, and core techniques."
+      },
+      "categoryKey": "acupuncture",
+      "pageCount": 60,
+      "previewPages": [
+        30,
+        31,
+        32
+      ],
+      "cover": "catalog/9baf7c7dd6d3/cover.webp",
+      "previews": [
+        "catalog/9baf7c7dd6d3/page-30.webp",
+        "catalog/9baf7c7dd6d3/page-31.webp",
+        "catalog/9baf7c7dd6d3/page-32.webp"
+      ],
+      "priceSar": 4.9,
+      "currency": "SAR",
+      "language": "zh",
+      "format": "PDF",
+      "memberIds": [],
+      "bundleId": null,
+      "checkoutUrl": "",
+      "contentFlags": {
+        "religiousClear": true,
+        "politicalClear": true,
+        "alcoholPorkClear": true,
+        "sexualClear": true
+      },
+      "category": {
+        "key": "acupuncture",
+        "zh": "针灸",
+        "ar": "الإبر الصينية",
+        "en": "Acupuncture"
+      }
+    },
+    {
+      "id": "b05a351b1a0b",
+      "kind": "book",
+      "status": "published",
+      "title": {
+        "zh": "古籍金匮要略",
+        "ar": "«الصندوق الذهبي» — نسخة قديمة",
+        "en": "The Golden Cabinet — Ancient Edition"
+      },
+      "desc": {
+        "ar": "نسخة قديمة من كتاب «الصندوق الذهبي»، أحد أهم النصوص الكلاسيكية في الطب الصيني التقليدي.",
+        "en": "An ancient edition of The Golden Cabinet, one of the core classics of traditional Chinese medicine."
+      },
+      "categoryKey": "classics",
+      "pageCount": 126,
+      "previewPages": [
+        63,
+        64,
+        65
+      ],
+      "cover": "catalog/b05a351b1a0b/cover.webp",
+      "previews": [
+        "catalog/b05a351b1a0b/page-63.webp",
+        "catalog/b05a351b1a0b/page-64.webp",
+        "catalog/b05a351b1a0b/page-65.webp"
+      ],
+      "priceSar": 4.9,
+      "currency": "SAR",
+      "language": "zh",
+      "format": "PDF",
+      "memberIds": [],
+      "bundleId": null,
+      "checkoutUrl": "",
+      "contentFlags": {
+        "religiousClear": true,
+        "politicalClear": true,
+        "alcoholPorkClear": true,
+        "sexualClear": true
+      },
+      "category": {
+        "key": "classics",
+        "zh": "经典古籍",
+        "ar": "كلاسيكيات الطب الصيني",
+        "en": "Chinese Medical Classics"
+      }
+    },
+    {
+      "id": "a6315de25209",
+      "kind": "book",
+      "status": "published",
+      "title": {
+        "zh": "小儿药证直诀",
+        "ar": "دليل أدوية الأطفال وعلامات الأمراض",
+        "en": "Direct Guide to Pediatric Medicines and Symptoms"
+      },
+      "desc": {
+        "ar": "نص كلاسيكي يتناول أدوية الأطفال وعلامات الأمراض عند الصغار.",
+        "en": "A classic text on pediatric medicines and the signs of illness in children."
+      },
+      "categoryKey": "classics",
+      "pageCount": 183,
+      "previewPages": [
+        91,
+        92,
+        93
+      ],
+      "cover": "catalog/a6315de25209/cover.webp",
+      "previews": [
+        "catalog/a6315de25209/page-91.webp",
+        "catalog/a6315de25209/page-92.webp",
+        "catalog/a6315de25209/page-93.webp"
+      ],
+      "priceSar": 4.9,
+      "currency": "SAR",
+      "language": "zh",
+      "format": "PDF",
+      "memberIds": [],
+      "bundleId": null,
+      "checkoutUrl": "",
+      "contentFlags": {
+        "religiousClear": true,
+        "politicalClear": true,
+        "alcoholPorkClear": true,
+        "sexualClear": true
+      },
+      "category": {
+        "key": "classics",
+        "zh": "经典古籍",
+        "ar": "كلاسيكيات الطب الصيني",
+        "en": "Chinese Medical Classics"
+      }
+    },
+    {
+      "id": "c438c9ca81b0",
+      "kind": "book",
+      "status": "published",
+      "title": {
+        "zh": "新刊黄帝内经灵枢（明刊本）",
+        "ar": "«لينغ شو» من كتاب الإمبراطور الأصفر — نسخة من عهد أسرة مينغ",
+        "en": "Ling Shu — Ming Dynasty Edition"
+      },
+      "desc": {
+        "ar": "نسخة من عهد أسرة مينغ من «لينغ شو»، الجزء العملي من كتاب الإمبراطور الأصفر الداخلي.",
+        "en": "A Ming-dynasty edition of the Ling Shu, the practical half of the Yellow Emperor's Inner Canon."
+      },
+      "categoryKey": "classics",
+      "pageCount": 216,
+      "previewPages": [
+        108,
+        109,
+        110
+      ],
+      "cover": "catalog/c438c9ca81b0/cover.webp",
+      "previews": [
+        "catalog/c438c9ca81b0/page-108.webp",
+        "catalog/c438c9ca81b0/page-109.webp",
+        "catalog/c438c9ca81b0/page-110.webp"
+      ],
+      "priceSar": 4.9,
+      "currency": "SAR",
+      "language": "zh",
+      "format": "PDF",
+      "memberIds": [],
+      "bundleId": null,
+      "checkoutUrl": "",
+      "contentFlags": {
+        "religiousClear": true,
+        "politicalClear": true,
+        "alcoholPorkClear": true,
+        "sexualClear": true
+      },
+      "category": {
+        "key": "classics",
+        "zh": "经典古籍",
+        "ar": "كلاسيكيات الطب الصيني",
+        "en": "Chinese Medical Classics"
+      }
+    },
+    {
+      "id": "690aa7fd4de9",
+      "kind": "book",
+      "status": "published",
+      "title": {
+        "zh": "注解伤寒论",
+        "ar": "«رسالة الحمى الباردة» مع شرح",
+        "en": "Treatise on Cold Damage — Annotated"
+      },
+      "desc": {
+        "ar": "نص «رسالة الحمى الباردة» مع شرح تفصيلي للمصطلحات والوصفات.",
+        "en": "The Treatise on Cold Damage with detailed annotations on terminology and formulas."
+      },
+      "categoryKey": "classics",
+      "pageCount": 237,
+      "previewPages": [
+        118,
+        119,
+        120
+      ],
+      "cover": "catalog/690aa7fd4de9/cover.webp",
+      "previews": [
+        "catalog/690aa7fd4de9/page-118.webp",
+        "catalog/690aa7fd4de9/page-119.webp",
+        "catalog/690aa7fd4de9/page-120.webp"
+      ],
+      "priceSar": 4.9,
+      "currency": "SAR",
+      "language": "zh",
+      "format": "PDF",
+      "memberIds": [],
+      "bundleId": null,
+      "checkoutUrl": "",
+      "contentFlags": {
+        "religiousClear": true,
+        "politicalClear": true,
+        "alcoholPorkClear": true,
+        "sexualClear": true
+      },
+      "category": {
+        "key": "classics",
+        "zh": "经典古籍",
+        "ar": "كلاسيكيات الطب الصيني",
+        "en": "Chinese Medical Classics"
+      }
+    },
+    {
+      "id": "c32761634478",
+      "kind": "book",
+      "status": "bundle-member",
+      "title": {
+        "zh": "灵枢经",
+        "ar": "«لينغ شو» — كتاب الإمبراطور الأصفر الداخلي",
+        "en": "Ling Shu — The Yellow Emperor's Inner Canon"
+      },
+      "desc": {
+        "ar": "الجزء الثاني من كتاب الإمبراطور الأصفر الداخلي، ويتناول الإبر والقنوات والوظائف الحيوية.",
+        "en": "The second part of the Yellow Emperor's Inner Canon, covering acupuncture, channels, and vital functions."
+      },
+      "categoryKey": "classics",
+      "pageCount": 165,
+      "previewPages": [
+        82,
+        83,
+        84
+      ],
+      "cover": "catalog/c32761634478/cover.webp",
+      "previews": [
+        "catalog/c32761634478/page-82.webp",
+        "catalog/c32761634478/page-83.webp",
+        "catalog/c32761634478/page-84.webp"
+      ],
+      "priceSar": 4.9,
+      "currency": "SAR",
+      "language": "zh",
+      "format": "PDF",
+      "memberIds": [],
+      "bundleId": "bundle-huangdi-neijing",
+      "checkoutUrl": "",
+      "contentFlags": {
+        "religiousClear": true,
+        "politicalClear": true,
+        "alcoholPorkClear": true,
+        "sexualClear": true
+      },
+      "category": {
+        "key": "classics",
+        "zh": "经典古籍",
+        "ar": "كلاسيكيات الطب الصيني",
+        "en": "Chinese Medical Classics"
+      }
+    },
+    {
+      "id": "0f5857c6b8e2",
+      "kind": "book",
+      "status": "published",
+      "title": {
+        "zh": "金匮要略方论",
+        "ar": "«الصندوق الذهبي» — رسائل الوصفات",
+        "en": "The Golden Cabinet — Formula Discourses"
+      },
+      "desc": {
+        "ar": "نص كلاسيكي في الوصفات الداخلية، يُعد مرجعًا أساسيًا في الطب الصيني التقليدي.",
+        "en": "A classic text on internal medicine formulas and a foundational reference in traditional Chinese medicine."
+      },
+      "categoryKey": "classics",
+      "pageCount": 125,
+      "previewPages": [
+        62,
+        63,
+        64
+      ],
+      "cover": "catalog/0f5857c6b8e2/cover.webp",
+      "previews": [
+        "catalog/0f5857c6b8e2/page-62.webp",
+        "catalog/0f5857c6b8e2/page-63.webp",
+        "catalog/0f5857c6b8e2/page-64.webp"
+      ],
+      "priceSar": 4.9,
+      "currency": "SAR",
+      "language": "zh",
+      "format": "PDF",
+      "memberIds": [],
+      "bundleId": null,
+      "checkoutUrl": "",
+      "contentFlags": {
+        "religiousClear": true,
+        "politicalClear": true,
+        "alcoholPorkClear": true,
+        "sexualClear": true
+      },
+      "category": {
+        "key": "classics",
+        "zh": "经典古籍",
+        "ar": "كلاسيكيات الطب الصيني",
+        "en": "Chinese Medical Classics"
+      }
+    },
+    {
+      "id": "97e9e0372e30",
+      "kind": "book",
+      "status": "bundle-member",
+      "title": {
+        "zh": "黄帝内经素问",
+        "ar": "«سو ون» — كتاب الإمبراطور الأصفر الداخلي",
+        "en": "Su Wen — The Yellow Emperor's Inner Canon"
+      },
+      "desc": {
+        "ar": "الجزء النظري من كتاب الإمبراطور الأصفر الداخلي، ويتناول المبادئ العامة للطب الصيني.",
+        "en": "The theoretical part of the Yellow Emperor's Inner Canon, covering the general principles of Chinese medicine."
+      },
+      "categoryKey": "classics",
+      "pageCount": 604,
+      "previewPages": [
+        302,
+        303,
+        304
+      ],
+      "cover": "catalog/97e9e0372e30/cover.webp",
+      "previews": [
+        "catalog/97e9e0372e30/page-302.webp",
+        "catalog/97e9e0372e30/page-303.webp",
+        "catalog/97e9e0372e30/page-304.webp"
+      ],
+      "priceSar": 4.9,
+      "currency": "SAR",
+      "language": "zh",
+      "format": "PDF",
+      "memberIds": [],
+      "bundleId": "bundle-huangdi-neijing",
+      "checkoutUrl": "",
+      "contentFlags": {
+        "religiousClear": true,
+        "politicalClear": true,
+        "alcoholPorkClear": true,
+        "sexualClear": true
+      },
+      "category": {
+        "key": "classics",
+        "zh": "经典古籍",
+        "ar": "كلاسيكيات الطب الصيني",
+        "en": "Chinese Medical Classics"
+      }
+    },
+    {
+      "id": "bundle-huangdi-neijing",
+      "kind": "bundle",
+      "status": "published",
+      "title": {
+        "zh": "黄帝内经（素问 + 灵枢）",
+        "ar": "كتاب الإمبراطور الأصفر الداخلي (سو ون + لينغ شو)",
+        "en": "The Yellow Emperor's Inner Canon (Su Wen + Ling Shu)"
+      },
+      "desc": {
+        "ar": "الجزءان النظري والعملي من كتاب الإمبراطور الأصفر الداخلي في ملف PDF واحد.",
+        "en": "The theoretical and practical parts of the Yellow Emperor's Inner Canon in one PDF set."
+      },
+      "categoryKey": "classics",
+      "pageCount": 769,
+      "previewPages": [
+        302,
+        303,
+        304
+      ],
+      "cover": "catalog/97e9e0372e30/cover.webp",
+      "previews": [
+        "catalog/97e9e0372e30/page-302.webp",
+        "catalog/97e9e0372e30/page-303.webp",
+        "catalog/97e9e0372e30/page-304.webp"
+      ],
+      "priceSar": 4.9,
+      "currency": "SAR",
+      "language": "zh",
+      "format": "PDF",
+      "memberIds": [
+        "97e9e0372e30",
+        "c32761634478"
+      ],
+      "bundleId": null,
+      "checkoutUrl": "",
+      "contentFlags": {
+        "religiousClear": true,
+        "politicalClear": true,
+        "alcoholPorkClear": true,
+        "sexualClear": true
+      },
+      "category": {
+        "key": "classics",
+        "zh": "经典古籍",
+        "ar": "كلاسيكيات الطب الصيني",
+        "en": "Chinese Medical Classics"
+      }
+    },
+    {
+      "id": "ff8d2c6589a4",
+      "kind": "book",
+      "status": "published",
+      "title": {
+        "zh": "中草药方选编（扫描版）",
+        "ar": "مختارات من وصفات الأعشاب الطبية — نسخة ممسوحة",
+        "en": "Selected Herbal Remedies — Scanned Edition"
+      },
+      "desc": {
+        "ar": "نسخة ممسوحة ضوئيًا من مختارات وصفات الأعشاب الطبية الصينية.",
+        "en": "A scanned edition of selected Chinese herbal remedy formulas."
+      },
+      "categoryKey": "formulary",
+      "pageCount": 294,
+      "previewPages": [
+        147,
+        148,
+        149
+      ],
+      "cover": "catalog/ff8d2c6589a4/cover.webp",
+      "previews": [
+        "catalog/ff8d2c6589a4/page-147.webp",
+        "catalog/ff8d2c6589a4/page-148.webp",
+        "catalog/ff8d2c6589a4/page-149.webp"
+      ],
+      "priceSar": 4.9,
+      "currency": "SAR",
+      "language": "zh",
+      "format": "PDF",
+      "memberIds": [],
+      "bundleId": null,
+      "checkoutUrl": "",
+      "contentFlags": {
+        "religiousClear": true,
+        "politicalClear": true,
+        "alcoholPorkClear": true,
+        "sexualClear": true
+      },
+      "category": {
+        "key": "formulary",
+        "zh": "方书与验方",
+        "ar": "كتب الوصفات",
+        "en": "Formularies & Remedies"
+      }
+    },
+    {
+      "id": "bundle-qianjia-miaofang",
+      "kind": "bundle",
+      "status": "published",
+      "title": {
+        "zh": "千家妙方（上下册）",
+        "ar": "وصفات من ألف بيت (المجلدان الأول والثاني)",
+        "en": "Remedies from a Thousand Households (Vol. 1–2)"
+      },
+      "desc": {
+        "ar": "مجلدان يجمعان وصفات منزلية مجربة، ويُسلَّمان في ملف PDF واحد.",
+        "en": "Two volumes of tested household remedies, delivered as one PDF set."
+      },
+      "categoryKey": "formulary",
+      "pageCount": 1316,
+      "previewPages": [
+        300,
+        301,
+        302
+      ],
+      "cover": "catalog/4f3ba3ce3476/cover.webp",
+      "previews": [
+        "catalog/4f3ba3ce3476/page-300.webp",
+        "catalog/4f3ba3ce3476/page-301.webp",
+        "catalog/4f3ba3ce3476/page-302.webp"
+      ],
+      "priceSar": 4.9,
+      "currency": "SAR",
+      "language": "zh",
+      "format": "PDF",
+      "memberIds": [
+        "4f3ba3ce3476",
+        "fd3f6d4d92b9"
+      ],
+      "bundleId": null,
+      "checkoutUrl": "",
+      "contentFlags": {
+        "religiousClear": true,
+        "politicalClear": true,
+        "alcoholPorkClear": true,
+        "sexualClear": true
+      },
+      "category": {
+        "key": "formulary",
+        "zh": "方书与验方",
+        "ar": "كتب الوصفات",
+        "en": "Formularies & Remedies"
+      }
+    },
+    {
+      "id": "4f3ba3ce3476",
+      "kind": "book",
+      "status": "bundle-member",
+      "title": {
+        "zh": "千家妙方（上册）",
+        "ar": "وصفات من ألف بيت — المجلد الأول",
+        "en": "Remedies from a Thousand Households — Volume 1"
+      },
+      "desc": {
+        "ar": "",
+        "en": ""
+      },
+      "categoryKey": "formulary",
+      "pageCount": 600,
+      "previewPages": [
+        300,
+        301,
+        302
+      ],
+      "cover": "catalog/4f3ba3ce3476/cover.webp",
+      "previews": [
+        "catalog/4f3ba3ce3476/page-300.webp",
+        "catalog/4f3ba3ce3476/page-301.webp",
+        "catalog/4f3ba3ce3476/page-302.webp"
+      ],
+      "priceSar": 4.9,
+      "currency": "SAR",
+      "language": "zh",
+      "format": "PDF",
+      "memberIds": [],
+      "bundleId": "bundle-qianjia-miaofang",
+      "checkoutUrl": "",
+      "contentFlags": {
+        "religiousClear": true,
+        "politicalClear": true,
+        "alcoholPorkClear": true,
+        "sexualClear": true
+      },
+      "category": {
+        "key": "formulary",
+        "zh": "方书与验方",
+        "ar": "كتب الوصفات",
+        "en": "Formularies & Remedies"
+      }
+    },
+    {
+      "id": "fd3f6d4d92b9",
+      "kind": "book",
+      "status": "bundle-member",
+      "title": {
+        "zh": "千家妙方（下册）",
+        "ar": "وصفات من ألف بيت — المجلد الثاني",
+        "en": "Remedies from a Thousand Households — Volume 2"
+      },
+      "desc": {
+        "ar": "",
+        "en": ""
+      },
+      "categoryKey": "formulary",
+      "pageCount": 716,
+      "previewPages": [
+        358,
+        359,
+        360
+      ],
+      "cover": "catalog/fd3f6d4d92b9/cover.webp",
+      "previews": [
+        "catalog/fd3f6d4d92b9/page-358.webp",
+        "catalog/fd3f6d4d92b9/page-359.webp",
+        "catalog/fd3f6d4d92b9/page-360.webp"
+      ],
+      "priceSar": 4.9,
+      "currency": "SAR",
+      "language": "zh",
+      "format": "PDF",
+      "memberIds": [],
+      "bundleId": "bundle-qianjia-miaofang",
+      "checkoutUrl": "",
+      "contentFlags": {
+        "religiousClear": true,
+        "politicalClear": true,
+        "alcoholPorkClear": true,
+        "sexualClear": true
+      },
+      "category": {
+        "key": "formulary",
+        "zh": "方书与验方",
+        "ar": "كتب الوصفات",
+        "en": "Formularies & Remedies"
+      }
+    },
+    {
+      "id": "d28618c93a3d",
+      "kind": "book",
+      "status": "published",
+      "title": {
+        "zh": "华佗秘方集卷",
+        "ar": "«مخطوطة هوا تو» — مجموعة الوصفات",
+        "en": "Hua Tuo Manuscript: Collected Remedies"
+      },
+      "desc": {
+        "ar": "مخطوطة صينية بخط اليد تُنسب إلى الطبيب هوا تو، وتضم مجموعة واسعة من الوصفات الطبية التقليدية.",
+        "en": "A handwritten Chinese manuscript attributed to the physician Hua Tuo, containing a broad collection of traditional remedies."
+      },
+      "categoryKey": "formulary",
+      "pageCount": 139,
+      "previewPages": [
+        69,
+        70,
+        71
+      ],
+      "cover": "catalog/d28618c93a3d/cover.webp",
+      "previews": [
+        "catalog/d28618c93a3d/page-69.webp",
+        "catalog/d28618c93a3d/page-70.webp",
+        "catalog/d28618c93a3d/page-71.webp"
+      ],
+      "priceSar": 4.9,
+      "currency": "SAR",
+      "language": "zh",
+      "format": "PDF",
+      "memberIds": [],
+      "bundleId": null,
+      "checkoutUrl": "",
+      "contentFlags": {
+        "religiousClear": true,
+        "politicalClear": true,
+        "alcoholPorkClear": true,
+        "sexualClear": true
+      },
+      "category": {
+        "key": "formulary",
+        "zh": "方书与验方",
+        "ar": "كتب الوصفات",
+        "en": "Formularies & Remedies"
+      }
+    },
+    {
+      "id": "f1eb898944c9",
+      "kind": "book",
+      "status": "published",
+      "title": {
+        "zh": "各科药方",
+        "ar": "وصفات لمختلف الأعراض",
+        "en": "Remedies Across Medical Branches"
+      },
+      "desc": {
+        "ar": "تجميع لوصفات طبية تقليدية موزعة على عدة فروع، مع المكونات والجرعات.",
+        "en": "A compilation of traditional remedies across several branches, with ingredients and dosages."
+      },
+      "categoryKey": "formulary",
+      "pageCount": 87,
+      "previewPages": [
+        43,
+        44,
+        45
+      ],
+      "cover": "catalog/f1eb898944c9/cover.webp",
+      "previews": [
+        "catalog/f1eb898944c9/page-43.webp",
+        "catalog/f1eb898944c9/page-44.webp",
+        "catalog/f1eb898944c9/page-45.webp"
+      ],
+      "priceSar": 4.9,
+      "currency": "SAR",
+      "language": "zh",
+      "format": "PDF",
+      "memberIds": [],
+      "bundleId": null,
+      "checkoutUrl": "",
+      "contentFlags": {
+        "religiousClear": true,
+        "politicalClear": true,
+        "alcoholPorkClear": true,
+        "sexualClear": true
+      },
+      "category": {
+        "key": "formulary",
+        "zh": "方书与验方",
+        "ar": "كتب الوصفات",
+        "en": "Formularies & Remedies"
+      }
+    },
+    {
+      "id": "aeebe52f6952",
+      "kind": "book",
+      "status": "published",
+      "title": {
+        "zh": "大清中医秘方名方",
+        "ar": "وصفات مشهورة من عهد أسرة تشينغ",
+        "en": "Famous Remedies of the Qing Dynasty"
+      },
+      "desc": {
+        "ar": "مجموعة وصفات طبية مشهورة دُوّنت في عهد أسرة تشينغ، مع شرح لمكوناتها.",
+        "en": "A collection of well-known remedies recorded during the Qing dynasty, with notes on their ingredients."
+      },
+      "categoryKey": "formulary",
+      "pageCount": 165,
+      "previewPages": [
+        82,
+        83,
+        84
+      ],
+      "cover": "catalog/aeebe52f6952/cover.webp",
+      "previews": [
+        "catalog/aeebe52f6952/page-82.webp",
+        "catalog/aeebe52f6952/page-83.webp",
+        "catalog/aeebe52f6952/page-84.webp"
+      ],
+      "priceSar": 4.9,
+      "currency": "SAR",
+      "language": "zh",
+      "format": "PDF",
+      "memberIds": [],
+      "bundleId": null,
+      "checkoutUrl": "",
+      "contentFlags": {
+        "religiousClear": true,
+        "politicalClear": true,
+        "alcoholPorkClear": true,
+        "sexualClear": true
+      },
+      "category": {
+        "key": "formulary",
+        "zh": "方书与验方",
+        "ar": "كتب الوصفات",
+        "en": "Formularies & Remedies"
+      }
+    },
+    {
+      "id": "8d979b36f3e7",
+      "kind": "book",
+      "status": "published",
+      "title": {
+        "zh": "海上仙方",
+        "ar": "وصفات بحرية مجربة",
+        "en": "Sea Remedies"
+      },
+      "desc": {
+        "ar": "مجموعة وصفات طبية تقليدية عُرفت باسم «وصفات البحر»، مكتوبة بلغة مختصرة.",
+        "en": "A collection of traditional remedies known as the sea formulas, written in concise language."
+      },
+      "categoryKey": "formulary",
+      "pageCount": 65,
+      "previewPages": [
+        32,
+        33,
+        34
+      ],
+      "cover": "catalog/8d979b36f3e7/cover.webp",
+      "previews": [
+        "catalog/8d979b36f3e7/page-32.webp",
+        "catalog/8d979b36f3e7/page-33.webp",
+        "catalog/8d979b36f3e7/page-34.webp"
+      ],
+      "priceSar": 4.9,
+      "currency": "SAR",
+      "language": "zh",
+      "format": "PDF",
+      "memberIds": [],
+      "bundleId": null,
+      "checkoutUrl": "",
+      "contentFlags": {
+        "religiousClear": true,
+        "politicalClear": true,
+        "alcoholPorkClear": true,
+        "sexualClear": true
+      },
+      "category": {
+        "key": "formulary",
+        "zh": "方书与验方",
+        "ar": "كتب الوصفات",
+        "en": "Formularies & Remedies"
+      }
+    },
+    {
+      "id": "f0bbdb41ef59",
+      "kind": "book",
+      "status": "published",
+      "title": {
+        "zh": "祖传方300例",
+        "ar": "٣٠٠ وصفة متوارثة",
+        "en": "300 Hereditary Remedies"
+      },
+      "desc": {
+        "ar": "ثلاثمائة وصفة طبية تناقلها جيل بعد جيل في عائلة طبيب صيني، مع تفاصيل المكونات وطريقة الإعداد.",
+        "en": "Three hundred remedies passed down through generations of a Chinese medical family, with ingredients and preparation notes."
+      },
+      "categoryKey": "formulary",
+      "pageCount": 81,
+      "previewPages": [
+        40,
+        41,
+        42
+      ],
+      "cover": "catalog/f0bbdb41ef59/cover.webp",
+      "previews": [
+        "catalog/f0bbdb41ef59/page-40.webp",
+        "catalog/f0bbdb41ef59/page-41.webp",
+        "catalog/f0bbdb41ef59/page-42.webp"
+      ],
+      "priceSar": 4.9,
+      "currency": "SAR",
+      "language": "zh",
+      "format": "PDF",
+      "memberIds": [],
+      "bundleId": null,
+      "checkoutUrl": "",
+      "contentFlags": {
+        "religiousClear": true,
+        "politicalClear": true,
+        "alcoholPorkClear": true,
+        "sexualClear": true
+      },
+      "category": {
+        "key": "formulary",
+        "zh": "方书与验方",
+        "ar": "كتب الوصفات",
+        "en": "Formularies & Remedies"
+      }
+    },
+    {
+      "id": "eb7d74b2ce16",
+      "kind": "book",
+      "status": "published",
+      "title": {
+        "zh": "秘传跌打药方",
+        "ar": "وصفات متوارثة لإصابات الكدمات",
+        "en": "Hereditary Remedies for Bruises and Injuries"
+      },
+      "desc": {
+        "ar": "مجموعة وصفات تقليدية مكتوبة بخط اليد لعلاج الكدمات والالتواءات والإصابات الخارجية.",
+        "en": "A handwritten collection of traditional remedies for bruises, sprains, and external injuries."
+      },
+      "categoryKey": "formulary",
+      "pageCount": 58,
+      "previewPages": [
+        29,
+        30,
+        31
+      ],
+      "cover": "catalog/eb7d74b2ce16/cover.webp",
+      "previews": [
+        "catalog/eb7d74b2ce16/page-29.webp",
+        "catalog/eb7d74b2ce16/page-30.webp",
+        "catalog/eb7d74b2ce16/page-31.webp"
+      ],
+      "priceSar": 4.9,
+      "currency": "SAR",
+      "language": "zh",
+      "format": "PDF",
+      "memberIds": [],
+      "bundleId": null,
+      "checkoutUrl": "",
+      "contentFlags": {
+        "religiousClear": true,
+        "politicalClear": true,
+        "alcoholPorkClear": true,
+        "sexualClear": true
+      },
+      "category": {
+        "key": "formulary",
+        "zh": "方书与验方",
+        "ar": "كتب الوصفات",
+        "en": "Formularies & Remedies"
+      }
+    },
+    {
+      "id": "483c82fab7d0",
+      "kind": "book",
+      "status": "published",
+      "title": {
+        "zh": "验方辑要",
+        "ar": "خلاصة الوصفات المجربة",
+        "en": "Compendium of Tested Remedies"
+      },
+      "desc": {
+        "ar": "تجميع لوصفات مجربة في أمراض متعددة، مع ملاحظات عن الإعداد.",
+        "en": "A compilation of tested remedies for various conditions, with preparation notes."
+      },
+      "categoryKey": "formulary",
+      "pageCount": 61,
+      "previewPages": [
+        30,
+        31,
+        32
+      ],
+      "cover": "catalog/483c82fab7d0/cover.webp",
+      "previews": [
+        "catalog/483c82fab7d0/page-30.webp",
+        "catalog/483c82fab7d0/page-31.webp",
+        "catalog/483c82fab7d0/page-32.webp"
+      ],
+      "priceSar": 4.9,
+      "currency": "SAR",
+      "language": "zh",
+      "format": "PDF",
+      "memberIds": [],
+      "bundleId": null,
+      "checkoutUrl": "",
+      "contentFlags": {
+        "religiousClear": true,
+        "politicalClear": true,
+        "alcoholPorkClear": true,
+        "sexualClear": true
+      },
+      "category": {
+        "key": "formulary",
+        "zh": "方书与验方",
+        "ar": "كتب الوصفات",
+        "en": "Formularies & Remedies"
+      }
+    },
+    {
+      "id": "35ec72e3842e",
+      "kind": "book",
+      "status": "published",
+      "title": {
+        "zh": "中草药彩色图谱（白金珍藏版）",
+        "ar": "أطلس النباتات الطبية الصينية بالألوان — النسخة الفاخرة",
+        "en": "Illustrated Atlas of Chinese Medicinal Plants — Deluxe Edition"
+      },
+      "desc": {
+        "ar": "أطلس مصور بالألوان يقع في أكثر من ألف صفحة، يعرض صور الأعشاب الطبية الصينية وأسمائها وخصائصها.",
+        "en": "A full-color atlas of more than a thousand pages covering Chinese medicinal herbs, their names, and characteristics."
+      },
+      "categoryKey": "herbs",
+      "pageCount": 1003,
+      "previewPages": [
+        501,
+        502,
+        503
+      ],
+      "cover": "catalog/35ec72e3842e/cover.webp",
+      "previews": [
+        "catalog/35ec72e3842e/page-501.webp",
+        "catalog/35ec72e3842e/page-502.webp",
+        "catalog/35ec72e3842e/page-503.webp"
+      ],
+      "priceSar": 4.9,
+      "currency": "SAR",
+      "language": "zh",
+      "format": "PDF",
+      "memberIds": [],
+      "bundleId": null,
+      "checkoutUrl": "",
+      "contentFlags": {
+        "religiousClear": true,
+        "politicalClear": true,
+        "alcoholPorkClear": true,
+        "sexualClear": true
+      },
+      "category": {
+        "key": "herbs",
+        "zh": "本草与图谱",
+        "ar": "الأعشاب والأطالس",
+        "en": "Herbs & Atlases"
+      }
+    },
+    {
+      "id": "6415e21bd61c",
+      "kind": "book",
+      "status": "published",
+      "title": {
+        "zh": "神农本草经",
+        "ar": "«بين تساو جينغ» — كتاب الأعشاب لشين نونغ",
+        "en": "Shennong Bencao Jing — The Divine Farmer's Materia Medica"
+      },
+      "desc": {
+        "ar": "أقدم كتاب صيني معروف في علم الأعشاب، يصنف النباتات والمعادن حسب خصائصها.",
+        "en": "The earliest known Chinese materia medica, classifying plants and minerals by their properties."
+      },
+      "categoryKey": "herbs",
+      "pageCount": 286,
+      "previewPages": [
+        143,
+        144,
+        145
+      ],
+      "cover": "catalog/6415e21bd61c/cover.webp",
+      "previews": [
+        "catalog/6415e21bd61c/page-143.webp",
+        "catalog/6415e21bd61c/page-144.webp",
+        "catalog/6415e21bd61c/page-145.webp"
+      ],
+      "priceSar": 4.9,
+      "currency": "SAR",
+      "language": "zh",
+      "format": "PDF",
+      "memberIds": [],
+      "bundleId": null,
+      "checkoutUrl": "",
+      "contentFlags": {
+        "religiousClear": true,
+        "politicalClear": true,
+        "alcoholPorkClear": true,
+        "sexualClear": true
+      },
+      "category": {
+        "key": "herbs",
+        "zh": "本草与图谱",
+        "ar": "الأعشاب والأطالس",
+        "en": "Herbs & Atlases"
+      }
+    }
+  ]
+}
