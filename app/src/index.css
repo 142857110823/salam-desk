@@ -215,6 +215,36 @@ details > summary::-webkit-details-marker {
     }
   }
 
+  @media (max-width: 639px) {
+    .store-support-ad {
+      gap: 0;
+      padding: 0.25rem;
+      border-radius: 999px;
+    }
+
+    .store-support-ad > button:first-child {
+      gap: 0;
+    }
+
+    .store-support-ad .store-support-short {
+      display: none;
+    }
+
+    .store-support-ad .store-alipay-badge span:last-child {
+      display: none;
+    }
+
+    .store-support-close {
+      position: absolute;
+      top: -6px;
+      inset-inline-end: -6px;
+      height: 18px;
+      width: 18px;
+      background: #fffdf7;
+      box-shadow: 0 0 0 1px #e2d6c1;
+    }
+  }
+
   .store-support-copy {
     display: none;
   }

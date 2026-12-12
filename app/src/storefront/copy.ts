@@ -48,8 +48,9 @@ export interface StoreCopy {
     category: string
     price: string
     buy: string
-    paymentPending: string
-    paymentPendingNote: string
+    buyNote: string
+    deliveryPending: string
+    deliveryPendingNote: string
     previewTitle: string
     previewNote: string
     previewShort: string
@@ -97,6 +98,21 @@ export interface StoreCopy {
     line: string
     accountLabel: string
     scanHint: string
+    close: string
+  }
+  checkout: {
+    title: string
+    intro: string
+    amountNote: string
+    orderLabel: string
+    copy: string
+    copied: string
+    paid: string
+    honesty: string
+    download: string
+    downloadPending: string
+    bundleNote: string
+    whatsapp: string
     close: string
   }
   footer: {
@@ -149,7 +165,7 @@ const ar: StoreCopy = {
     statBooks: 'كتابًا',
     statPages: 'صفحة',
     statFormat: 'صيغة PDF',
-    paymentBanner: 'بوابة الدفع قيد التجهيز — يمكنك تصفح الكتب ومعاينة الصفحات الآن.',
+    paymentBanner: 'الدفع عبر Alipay متاح لبعض الكتب الآن — بقية المكتبة قيد الرفع.',
   },
   library: {
     eyebrow: 'المكتبة',
@@ -178,9 +194,10 @@ const ar: StoreCopy = {
     language: 'لغة المحتوى',
     category: 'التصنيف',
     price: 'السعر',
-    buy: 'شراء وتحميل فوري',
-    paymentPending: 'الدفع قيد التجهيز',
-    paymentPendingNote: 'لم تُفعّل بوابة الدفع بعد. سيظهر زر الشراء فور ربط قناة الدفع.',
+    buy: 'الشراء عبر Alipay',
+    buyNote: 'بعد الدفع اضغط «لقد دفعت» لعرض رابط التنزيل.',
+    deliveryPending: 'رابط التنزيل قيد التجهيز',
+    deliveryPendingNote: 'لم يُرفع ملف هذا الكتاب بعد. سيظهر زر الشراء فور تجهيز رابط التنزيل.',
     previewTitle: 'معاينة من داخل الكتاب',
     previewNote: 'ثلاث صفحات من منتصف الكتاب، كما هي في النسخة الأصلية.',
     previewShort: 'الصفحات المتاحة من الكتاب، كما هي في النسخة الأصلية.',
@@ -193,7 +210,7 @@ const ar: StoreCopy = {
   trust: {
     title: 'لماذا هذه المكتبة؟',
     instantTitle: 'تسليم فوري',
-    instantBody: 'يصلك رابط تحميل PDF فور تأكيد الدفع.',
+    instantBody: 'بعد الدفع اضغط زر التنزيل لتحصل على ملف PDF مباشرة.',
     secureTitle: 'دفع آمن',
     secureBody: 'تُعالج المدفوعات عبر منصة دفع موثوقة، ولا نحتفظ ببيانات البطاقة.',
     noAccountTitle: 'بدون حساب',
@@ -204,9 +221,9 @@ const ar: StoreCopy = {
     step1Title: 'اختر الكتاب',
     step1Body: 'تصفّح المكتبة وافتح معاينة الصفحات الثلاث.',
     step2Title: 'أكمل الدفع',
-    step2Body: 'ستُفتح بوابة دفع آمنة بعد تفعيلها.',
+    step2Body: 'امسح رمز Alipay الظاهر في صفحة الكتاب وأكمل التحويل.',
     step3Title: 'حمّل ملف PDF',
-    step3Body: 'يصلك رابط التحميل فور تأكيد الدفع.',
+    step3Body: 'اضغط «لقد دفعت» ثم نزّل ملف PDF مباشرة.',
   },
   about: {
     title: 'عن المكتبة',
@@ -231,12 +248,27 @@ const ar: StoreCopy = {
     scanHint: 'افتح تطبيق Alipay ثم امسح الرمز.',
     close: 'إغلاق',
   },
+  checkout: {
+    title: 'الدفع عبر Alipay',
+    intro: 'امسح الرمز وأكمل التحويل، وأضف رقم الطلب في ملاحظة الدفع.',
+    amountNote: 'السعر بالريال السعودي؛ قد يعرض Alipay مبلغًا مختلفًا باليوان حسب سعر الصرف.',
+    orderLabel: 'رقم الطلب',
+    copy: 'نسخ',
+    copied: 'تم النسخ',
+    paid: 'لقد دفعت — اعرض التنزيل',
+    honesty: 'لا يمكن للموقع التحقق من التحويل تلقائيًا؛ فتح التنزيل يعني أنك أكملت الدفع.',
+    download: 'تنزيل PDF',
+    downloadPending: 'رابط التنزيل غير متوفر بعد.',
+    bundleNote: 'هذه المجموعة تضم ملفين؛ نزّل كل ملف على حدة.',
+    whatsapp: 'إرسال رقم الطلب عبر WhatsApp',
+    close: 'إغلاق',
+  },
   footer: {
     tagline: 'مكتبة رقمية للكتب والمخطوطات الصينية.',
     privacy: 'الخصوصية',
     terms: 'الشروط',
     aiNote: 'صيغت النصوص العربية بمساعدة الذكاء الاصطناعي.',
-    paymentNote: 'بوابة الدفع قيد التجهيز.',
+    paymentNote: 'الدفع عبر Alipay.',
     rights: '© 2026 سلام ديسك. جميع الحقوق محفوظة.',
     navigate: 'تنقّل',
   },
@@ -259,12 +291,12 @@ const ar: StoreCopy = {
     ],
     terms: [
       'المنتجات المعروضة كتب رقمية بصيغة PDF، وليست نسخًا ورقية.',
-      'يبدأ التسليم فور تأكيد الدفع، ويُتاح رابط التحميل للطلب نفسه.',
+      'يُتاح رابط التحميل بعد أن يؤكد المشتري إتمام الدفع؛ ولا يتحقق الموقع من التحويل تلقائيًا.',
       'محتوى الكتب باللغة الصينية كما ورد في النسخ الأصلية، وليس ترجمة عربية.',
       'لا يجوز إعادة بيع الملفات أو نسخها أو توزيعها دون إذن.',
       'المعروض مواد ثقافية وتاريخية، ولا يمثل دعوة إلى ممارسة دينية أو طبية.',
-      'تُعالج طلبات الاسترداد وفق سياسة مزود الدفع، وبما لا يخالف الأنظمة المعمول بها.',
-      'لم تُفعّل بوابة الدفع بعد، ولا تشكل الصفحات الحالية عرضًا ملزمًا للبيع.',
+      'لا تُرد المدفوعات بعد بدء التنزيل، إلا إذا كان الملف معيبًا.',
+      'الدفع يتم عبر تحويل Alipay، ويُعد إتمام التحويل موافقة على هذه الشروط.',
     ],
     contactPending: 'قناة التواصل قيد التجهيز.',
   },
@@ -295,7 +327,7 @@ const en: StoreCopy = {
     statBooks: 'books',
     statPages: 'pages',
     statFormat: 'PDF format',
-    paymentBanner: 'Checkout is being set up — you can browse and preview every book now.',
+    paymentBanner: 'Alipay checkout is live for part of the library — the rest is uploading.',
   },
   library: {
     eyebrow: 'Library',
@@ -324,9 +356,10 @@ const en: StoreCopy = {
     language: 'Content language',
     category: 'Category',
     price: 'Price',
-    buy: 'Buy and download',
-    paymentPending: 'Checkout coming soon',
-    paymentPendingNote: 'Checkout is not connected yet. The buy button will appear once a payment channel is live.',
+    buy: 'Buy with Alipay',
+    buyNote: 'After paying, tap “I have paid” to reveal the download link.',
+    deliveryPending: 'Download link coming soon',
+    deliveryPendingNote: 'This book has not been uploaded yet. The buy button will appear once its download link is ready.',
     previewTitle: 'Inside the book',
     previewNote: 'Three pages from the middle of the book, exactly as scanned.',
     previewShort: 'The available pages from the book, exactly as scanned.',
@@ -339,7 +372,7 @@ const en: StoreCopy = {
   trust: {
     title: 'Why this library?',
     instantTitle: 'Instant delivery',
-    instantBody: 'A PDF download link is issued as soon as payment is confirmed.',
+    instantBody: 'After paying, tap the download button to get the PDF right away.',
     secureTitle: 'Secure payment',
     secureBody: 'Payments are handled by a trusted provider. We never store card details.',
     noAccountTitle: 'No account',
@@ -350,9 +383,9 @@ const en: StoreCopy = {
     step1Title: 'Choose a book',
     step1Body: 'Browse the library and open the three-page preview.',
     step2Title: 'Complete payment',
-    step2Body: 'A secure checkout opens once it is connected.',
+    step2Body: 'Scan the Alipay code on the book page and complete the transfer.',
     step3Title: 'Download the PDF',
-    step3Body: 'Your download link is issued after payment is confirmed.',
+    step3Body: 'Tap “I have paid”, then download the PDF directly.',
   },
   about: {
     title: 'About the library',
@@ -377,12 +410,27 @@ const en: StoreCopy = {
     scanHint: 'Open the Alipay app and scan the code.',
     close: 'Close',
   },
+  checkout: {
+    title: 'Pay with Alipay',
+    intro: 'Scan the code and complete the transfer; add the order code in the payment note.',
+    amountNote: 'The price is in SAR; Alipay may show a different CNY amount based on its exchange rate.',
+    orderLabel: 'Order code',
+    copy: 'Copy',
+    copied: 'Copied',
+    paid: 'I have paid — show download',
+    honesty: 'This site cannot verify the transfer automatically; opening the download means you have paid.',
+    download: 'Download PDF',
+    downloadPending: 'The download link is not available yet.',
+    bundleNote: 'This set contains two files; download each file separately.',
+    whatsapp: 'Send the order code on WhatsApp',
+    close: 'Close',
+  },
   footer: {
     tagline: 'A digital library of Chinese books and manuscripts.',
     privacy: 'Privacy',
     terms: 'Terms',
     aiNote: 'Arabic copy was drafted with AI assistance.',
-    paymentNote: 'Checkout is being set up.',
+    paymentNote: 'Payment via Alipay.',
     rights: '© 2026 Salam Desk. All rights reserved.',
     navigate: 'Navigate',
   },
@@ -405,12 +453,12 @@ const en: StoreCopy = {
     ],
     terms: [
       'All products are digital PDF books, not printed copies.',
-      'Delivery starts after payment is confirmed, and the download link is issued for that order.',
+      'The download link is shown after the buyer confirms payment; the site does not verify transfers automatically.',
       'Book content is in Chinese as captured in the original editions; it is not an Arabic translation.',
       'Files may not be resold, copied, or redistributed without permission.',
       'The materials are cultural and historical content, not an invitation to religious or medical practice.',
-      'Refund requests are handled under the payment provider policy and applicable law.',
-      'Checkout is not connected yet, and the current pages are not a binding offer for sale.',
+      'Payments are not refunded once the download has started, unless the file is defective.',
+      'Payment is made by Alipay transfer, and completing the transfer constitutes acceptance of these terms.',
     ],
     contactPending: 'The contact channel is being set up.',
   },
@@ -439,7 +487,7 @@ const zh: StoreCopy = {
     statBooks: '本书',
     statPages: '页',
     statFormat: 'PDF 格式',
-    paymentBanner: '支付通道正在配置中 — 现在可以浏览并预览每本书。',
+    paymentBanner: '部分书籍已支持支付宝付款 — 其余书籍正在上传。',
   },
   library: {
     eyebrow: '书架',
@@ -468,9 +516,10 @@ const zh: StoreCopy = {
     language: '内容语言',
     category: '分类',
     price: '价格',
-    buy: '购买并下载',
-    paymentPending: '支付通道配置中',
-    paymentPendingNote: '支付尚未接通；接通后购买按钮会自动出现。',
+    buy: '支付宝购买',
+    buyNote: '付款后点击「我已完成付款」显示下载链接。',
+    deliveryPending: '下载链接配置中',
+    deliveryPendingNote: '本书文件尚未上传；下载链接就绪后会显示购买按钮。',
     previewTitle: '书内预览',
     previewNote: '取自书本中部的三页，与原扫描件一致。',
     previewShort: '书中可用页面，与原扫描件一致。',
@@ -483,7 +532,7 @@ const zh: StoreCopy = {
   trust: {
     title: '为什么选择这里？',
     instantTitle: '即时交付',
-    instantBody: '付款确认后立即发出 PDF 下载链接。',
+    instantBody: '付款后点击下载按钮，立即拿到 PDF。',
     secureTitle: '安全支付',
     secureBody: '付款由可信平台处理，我们不保存银行卡信息。',
     noAccountTitle: '无需账号',
@@ -494,9 +543,9 @@ const zh: StoreCopy = {
     step1Title: '选书',
     step1Body: '浏览书架，打开中间三页预览。',
     step2Title: '付款',
-    step2Body: '支付通道接通后会打开安全结账页。',
+    step2Body: '在书籍页扫描支付宝收款码并完成转账。',
     step3Title: '下载 PDF',
-    step3Body: '付款确认后立即收到下载链接。',
+    step3Body: '点击「我已完成付款」，然后直接下载 PDF。',
   },
   about: {
     title: '关于书架',
@@ -520,12 +569,27 @@ const zh: StoreCopy = {
     scanHint: '打开支付宝 App，扫描二维码。',
     close: '关闭',
   },
+  checkout: {
+    title: '支付宝付款',
+    intro: '扫码完成转账，并在转账备注里填写订单号。',
+    amountNote: '标价为沙特里亚尔；支付宝可能按汇率显示不同的人民币金额。',
+    orderLabel: '订单号',
+    copy: '复制',
+    copied: '已复制',
+    paid: '我已完成付款，显示下载',
+    honesty: '本站无法自动核对到账；打开下载即视为你已完成付款。',
+    download: '下载 PDF',
+    downloadPending: '下载链接暂未配置。',
+    bundleNote: '本套装包含两个文件，请分别下载。',
+    whatsapp: '通过 WhatsApp 发送订单号',
+    close: '关闭',
+  },
   footer: {
     tagline: '中文书籍与手稿数字书架。',
     privacy: '隐私政策',
     terms: '服务条款',
     aiNote: '阿语文案为 AI 起草。',
-    paymentNote: '支付通道配置中。',
+    paymentNote: '支付宝收款。',
     rights: '© 2026 Salam Desk. 保留所有权利。',
     navigate: '导航',
   },
@@ -548,12 +612,12 @@ const zh: StoreCopy = {
     ],
     terms: [
       '所有商品均为 PDF 数字书，不是纸质书。',
-      '付款确认后开始交付，下载链接仅对当次订单签发。',
+      '买家确认付款后显示下载链接；本站不会自动核对转账。',
       '书籍内容为中文原版扫描件，不是阿拉伯语译本。',
       '未经许可不得转售、复制或分发文件。',
       '展示内容为文化与历史资料，不构成宗教或医疗实践指引。',
-      '退款按支付平台政策及适用法律处理。',
-      '支付尚未接通，当前页面不构成有约束力的销售要约。',
+      '开始下载后不退款，文件损坏除外。',
+      '通过支付宝转账付款，完成转账即视为接受本条款。',
     ],
     contactPending: '联系渠道配置中。',
   },

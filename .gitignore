@@ -23,6 +23,7 @@ _tmp_qa/
 _tmp_content/
 _tmp_scan_pdfs.py
 content/catalog-source.json
+content/download-manifest.json
 *.log
 
 # OS / editor / tooling

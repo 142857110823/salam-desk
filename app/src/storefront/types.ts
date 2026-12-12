@@ -46,4 +46,5 @@ export interface StoreConfig {
   donationReady: boolean
   donationAccount: string
   contactEmail: string
+  whatsappE164: string
 }

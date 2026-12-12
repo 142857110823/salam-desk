@@ -3,6 +3,8 @@ import { useCallback, useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { BookCard } from './BookCard'
 import { BookCover } from './BookCover'
+import downloadLinks from '../data/download-links.json'
+import { CheckoutModal } from './CheckoutModal'
 import {
   assetUrl,
   bookById,
@@ -18,10 +20,13 @@ import { useStoreLang } from './language-context'
 import { PreviewLightbox } from './PreviewLightbox'
 import { StoreNotFound } from './StoreNotFound'
 
+const links = downloadLinks as Record<string, string>
+
 export function BookPage() {
   const { id } = useParams<{ id: string }>()
   const { lang, rtl, t } = useStoreLang()
   const [previewIndex, setPreviewIndex] = useState<number | null>(null)
+  const [checkoutId, setCheckoutId] = useState<string | null>(null)
 
   const book = id ? bookById.get(id) : undefined
 
@@ -31,11 +36,16 @@ export function BookPage() {
 
   const closePreview = useCallback(() => setPreviewIndex(null), [])
   const changePreview = useCallback((index: number) => setPreviewIndex(index), [])
+  const closeCheckout = useCallback(() => setCheckoutId(null), [])
 
   if (!book) return <StoreNotFound />
 
   const members = membersOf(book)
   const related = relatedBooks(book)
+  const deliverable =
+    book.kind === 'bundle'
+      ? members.length > 0 && members.every((member) => Boolean(links[member.id]))
+      : Boolean(links[book.id])
   const title = titleFor(book, lang)
   const subtitle = subtitleFor(book, lang)
   const description = descFor(book, lang)
@@ -88,16 +98,29 @@ export function BookPage() {
                 {t.detail.buy}
                 <Download size={16} />
               </a>
+            ) : deliverable ? (
+              <button
+                type="button"
+                onClick={() => setCheckoutId(book.id)}
+                className="store-btn-primary mt-5 w-full justify-center"
+              >
+                {t.detail.buy}
+                <Download size={16} />
+              </button>
             ) : (
               <button
                 type="button"
                 disabled
                 className="store-btn-primary mt-5 w-full justify-center disabled:bg-[#d6cbb6] disabled:text-[#3f4a43]"
               >
-                {t.detail.paymentPending}
+                {t.detail.deliveryPending}
               </button>
             )}
-            <p className="mt-3 text-[11px] leading-6 text-store-ink/45">{t.detail.paymentPendingNote}</p>
+            {book.checkoutUrl ? null : (
+              <p className="mt-3 text-[11px] leading-6 text-store-ink/45">
+                {deliverable ? t.detail.buyNote : t.detail.deliveryPendingNote}
+              </p>
+            )}
           </div>
 
           <p className="mt-4 flex items-start gap-2 rounded-xl border border-store-brass/30 bg-store-brass-soft/50 px-4 py-3 text-[11px] leading-6 text-[#6d4a12]">
@@ -229,6 +252,10 @@ export function BookPage() {
           onIndex={changePreview}
           onClose={closePreview}
         />
+      ) : null}
+
+      {checkoutId === book.id ? (
+        <CheckoutModal key={book.id} book={book} members={members} onClose={closeCheckout} />
       ) : null}
     </div>
   )

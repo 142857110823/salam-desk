@@ -51,7 +51,7 @@ export function SupportWidget() {
           type="button"
           onClick={hide}
           aria-label={t.support.close}
-          className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-store-ink/35 transition-colors hover:bg-store-palm/5 hover:text-store-ink"
+          className="store-support-close mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-store-ink/35 transition-colors hover:bg-store-palm/5 hover:text-store-ink"
         >
           <X size={13} />
         </button>
