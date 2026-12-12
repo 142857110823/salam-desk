@@ -165,7 +165,7 @@ const ar: StoreCopy = {
     statBooks: 'كتابًا',
     statPages: 'صفحة',
     statFormat: 'صيغة PDF',
-    paymentBanner: 'الدفع عبر Alipay متاح لبعض الكتب الآن — بقية المكتبة قيد الرفع.',
+    paymentBanner: 'الدفع عبر Alipay متاح الآن — امسح الرمز ثم نزّل ملف PDF.',
   },
   library: {
     eyebrow: 'المكتبة',
@@ -327,7 +327,7 @@ const en: StoreCopy = {
     statBooks: 'books',
     statPages: 'pages',
     statFormat: 'PDF format',
-    paymentBanner: 'Alipay checkout is live for part of the library — the rest is uploading.',
+    paymentBanner: 'Alipay checkout is now available — scan the code, then download the PDF.',
   },
   library: {
     eyebrow: 'Library',
@@ -487,7 +487,7 @@ const zh: StoreCopy = {
     statBooks: '本书',
     statPages: '页',
     statFormat: 'PDF 格式',
-    paymentBanner: '部分书籍已支持支付宝付款 — 其余书籍正在上传。',
+    paymentBanner: '已支持支付宝扫码付款 — 扫码后即可下载 PDF。',
   },
   library: {
     eyebrow: '书架',

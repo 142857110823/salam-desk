@@ -12,7 +12,7 @@
 - 商城：首页、详情、三页预览灯箱、三语切换、搜索、分类、分页、PWA 离线壳已实现；1440×900 与 390×844 已浏览器验证。
 - 内容：全部可打开资料已纳入；宗教/玄学内容用中性分类与免责声明呈现，不写教义解释。
 - 支付：商品页显示支付宝个人收款码；买家付款后点「我已完成付款」显示下载。不核对到账、不做付款回调，属于凭自觉下载。
-- 交付：付费 PDF 不进仓库、不进 `public`；托管在 AnonDrop，直链写在 `app/src/data/download-links.json`，上传进度见 `docs/04_验证与日志.md` §4。
+- 交付：付费 PDF 不进仓库、不进 `public`；托管在 AnonDrop，507 条直链写在 `app/src/data/download-links.json`（503 个唯一文件，7.74GB）。
 - 打赏：已接入支付宝收款码 `app/public/donate-alipay.jpg`；首页支持卡、右下角入口、弹窗三处一致。
 - 仓库：<https://github.com/142857110823/salam-desk>。
 - 线上：<https://142857110823.github.io/salam-desk/>（GitHub Pages，Actions 部署；2026-12-12 已验证 505 个商品、64,052 页、免责声明与支付宝入口）。
