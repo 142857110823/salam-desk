@@ -6,7 +6,24 @@ const catalog = catalogData as CatalogFile
 const storeConfig = storeConfigData as StoreConfig
 
 export const allBooks: StoreBook[] = catalog.items
-export const books: StoreBook[] = catalog.items.filter((book) => book.status === 'published')
+const CATEGORY_ORDER = [
+  'classics',
+  'formulary',
+  'herbs',
+  'acupuncture',
+  'luban',
+  'qimen',
+  'life',
+  'taoist',
+]
+export const books: StoreBook[] = catalog.items
+  .filter((book) => book.status === 'published')
+  .sort((a, b) => {
+    const ai = CATEGORY_ORDER.indexOf(a.category.key)
+    const bi = CATEGORY_ORDER.indexOf(b.category.key)
+    const order = (ai === -1 ? 99 : ai) - (bi === -1 ? 99 : bi)
+    return order || a.title.zh.localeCompare(b.title.zh, 'zh')
+  })
 export const config: StoreConfig = storeConfig
 
 export const bookById = new Map(books.map((book) => [book.id, book]))
@@ -26,14 +43,24 @@ export function countByCategory(key: string): number {
 }
 
 export function titleFor(book: StoreBook, lang: StoreLang): string {
-  if (lang === 'ar') return book.title.ar || book.title.en || book.title.zh
-  if (lang === 'en') return book.title.en || book.title.ar || book.title.zh
+  if (lang === 'ar') {
+    return book.title.ar || book.title.en || `مخطوطة صينية — ${book.title.zh}`
+  }
+  if (lang === 'en') {
+    return book.title.en || book.title.ar || `Chinese manuscript — ${book.title.zh}`
+  }
   return book.title.zh
 }
 
 export function subtitleFor(book: StoreBook, lang: StoreLang): string {
   if (lang === 'zh') return book.title.en || ''
   return book.title.zh
+}
+
+export function coverTitleFor(book: StoreBook, lang: StoreLang): string {
+  if (lang === 'ar' && !book.title.ar) return 'مخطوطة صينية'
+  if (lang === 'en' && !book.title.en && !book.title.ar) return 'Chinese manuscript'
+  return titleFor(book, lang)
 }
 
 export function descFor(book: StoreBook, lang: StoreLang): string {

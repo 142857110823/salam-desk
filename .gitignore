@@ -13,6 +13,10 @@ app/dist/
 app/.env
 app/.env.*
 
+# python cache
+__pycache__/
+*.pyc
+
 # temporary artifacts
 _tmp/
 _tmp_qa/

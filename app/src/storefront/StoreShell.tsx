@@ -1,7 +1,8 @@
-import { BookOpen, Heart, Menu, X } from 'lucide-react'
+import { BookOpen, Heart, Info, Menu, X } from 'lucide-react'
 import { useState } from 'react'
 import { Link, Outlet, useLocation, useNavigate } from 'react-router-dom'
 import { useStoreLang } from './language-context'
+import { SupportWidget } from './SupportWidget'
 import type { StoreLang } from './types'
 
 const languageOptions: { value: StoreLang; label: string }[] = [
@@ -51,10 +52,10 @@ export function StoreShell() {
         rtl ? 'font-store-ar' : 'font-store-latin'
       }`}
     >
-      <div className="store-topline">
-        <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-5 py-2 text-[11px] tracking-wide text-store-palm/75 sm:px-8">
-          <span>{t.hero.eyebrow}</span>
-          <span className="hidden sm:inline">{t.hero.statFormat}</span>
+      <div className="store-disclaimer">
+        <div className="mx-auto flex max-w-6xl items-center justify-center gap-1.5 px-4 py-1.5 text-center text-[10px] leading-4 sm:text-[11px]">
+          <Info size={11} className="shrink-0 opacity-70" />
+          <span className="line-clamp-2">{t.disclaimer}</span>
         </div>
       </div>
 
@@ -190,6 +191,8 @@ export function StoreShell() {
           </div>
         </div>
       </footer>
+
+      <SupportWidget />
     </div>
   )
 }

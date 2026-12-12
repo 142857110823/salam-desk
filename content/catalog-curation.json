@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "currency": "SAR",
   "defaultPriceSar": 4.9,
   "fallbackCategory": "classics",
@@ -24,34 +24,104 @@
       "zh": "针灸",
       "ar": "الإبر الصينية",
       "en": "Acupuncture"
+    },
+    "taoist": {
+      "zh": "术方玄学",
+      "ar": "مخطوطات ودراسات صينية",
+      "en": "Chinese Manuscripts & Studies"
+    },
+    "luban": {
+      "zh": "鲁班书",
+      "ar": "كتب الحرف والبناء",
+      "en": "Craft & Building Manuals"
+    },
+    "qimen": {
+      "zh": "奇门遁甲",
+      "ar": "التنجيم الصيني",
+      "en": "Chinese Divination"
+    },
+    "life": {
+      "zh": "生活秘术",
+      "ar": "مخطوطات الحياة اليومية",
+      "en": "Everyday Life Manuscripts"
     }
   },
-  "exclude": [
-    {
-      "match": ["术方玄学"],
-      "reason": "宗教/玄学内容，按 P1 2026-12-04 决定暂不上架"
+  "categoryByTopDir": {
+    "中医妙方": "classics",
+    "术方玄学": "taoist",
+    "鲁班书--全集": "luban",
+    "奇门遁甲高级运筹班(1)(1)(1).pdf": "qimen",
+    "生活秘术无水印.pdf": "life"
+  },
+  "categoryCopy": {
+    "taoist": {
+      "descAr": "نسخة مصورة من مخطوطة صينية قديمة ضمن مجموعة الدراسات الصينية. المحتوى باللغة الصينية كما ورد في الأصل.",
+      "descEn": "A scanned Chinese manuscript from the Chinese studies collection. Content is in Chinese as originally written."
     },
-    {
-      "match": ["鲁班书"],
-      "reason": "民间法术内容，暂不上架"
+    "luban": {
+      "descAr": "نسخة مصورة من كتاب صيني تقليدي في الحرف والبناء. المحتوى باللغة الصينية.",
+      "descEn": "A scanned traditional Chinese manual on crafts and building. Content is in Chinese."
     },
-    {
-      "match": ["奇门遁甲"],
-      "reason": "占卜内容，暂不上架"
+    "qimen": {
+      "descAr": "نسخة مصورة من نص صيني تقليدي في التنجيم. المحتوى باللغة الصينية.",
+      "descEn": "A scanned traditional Chinese text on divination. Content is in Chinese."
     },
-    {
-      "match": ["生活秘术"],
-      "reason": "民间秘术内容，暂不上架"
-    },
-    {
-      "match": ["千金药酒方"],
-      "reason": "含药酒（酒精）内容，不符合沙特市场红线"
-    },
-    {
-      "match": ["鬼门十三针法"],
-      "reason": "含祝由/迷信内容，需人工复核后再定"
+    "life": {
+      "descAr": "نسخة مصورة من مخطوطة صينية في الحياة اليومية. المحتوى باللغة الصينية.",
+      "descEn": "A scanned Chinese manuscript on everyday life. Content is in Chinese."
     }
-  ],
+  },
+  "contentFlagsByCategory": {
+    "classics": {
+      "religiousClear": true,
+      "politicalClear": true,
+      "alcoholPorkClear": true,
+      "sexualClear": true
+    },
+    "formulary": {
+      "religiousClear": true,
+      "politicalClear": true,
+      "alcoholPorkClear": true,
+      "sexualClear": true
+    },
+    "herbs": {
+      "religiousClear": true,
+      "politicalClear": true,
+      "alcoholPorkClear": true,
+      "sexualClear": true
+    },
+    "acupuncture": {
+      "religiousClear": true,
+      "politicalClear": true,
+      "alcoholPorkClear": true,
+      "sexualClear": true
+    },
+    "taoist": {
+      "religiousClear": false,
+      "politicalClear": true,
+      "alcoholPorkClear": true,
+      "sexualClear": true
+    },
+    "luban": {
+      "religiousClear": false,
+      "politicalClear": true,
+      "alcoholPorkClear": true,
+      "sexualClear": true
+    },
+    "qimen": {
+      "religiousClear": false,
+      "politicalClear": true,
+      "alcoholPorkClear": true,
+      "sexualClear": true
+    },
+    "life": {
+      "religiousClear": false,
+      "politicalClear": true,
+      "alcoholPorkClear": true,
+      "sexualClear": true
+    }
+  },
+  "exclude": [],
   "bundles": [
     {
       "id": "bundle-qianjia-miaofang",
@@ -100,6 +170,48 @@
       "descAr": "مجموعة وصفات تقليدية مكتوبة بخط اليد لعلاج الكدمات والالتواءات والإصابات الخارجية.",
       "descEn": "A handwritten collection of traditional remedies for bruises, sprains, and external injuries.",
       "categoryKey": "formulary"
+    },
+    "千金药酒方": {
+      "titleZh": "千金药酒方",
+      "titleAr": "وصفات النبيذ الطبي التقليدي",
+      "titleEn": "Traditional Medicinal Wine Formulas",
+      "descAr": "مجموعة وصفات طبية صينية تقليدية تُحضَّر بالنبيذ أو الكحول. المحتوى باللغة الصينية.",
+      "descEn": "A collection of traditional Chinese medicinal formulas prepared with wine or alcohol. Content is in Chinese.",
+      "categoryKey": "formulary",
+      "contentFlags": {
+        "religiousClear": true,
+        "politicalClear": true,
+        "alcoholPorkClear": false,
+        "sexualClear": true
+      }
+    },
+    "鬼门十三针法": {
+      "titleZh": "鬼门十三针法",
+      "titleAr": "طريقة الإبر الثلاث عشرة",
+      "titleEn": "Thirteen-Needle Method",
+      "descAr": "نص صيني تقليدي في الإبر والعلاج الشعبي. المحتوى باللغة الصينية.",
+      "descEn": "A traditional Chinese text on acupuncture and folk healing. Content is in Chinese.",
+      "categoryKey": "acupuncture",
+      "contentFlags": {
+        "religiousClear": false,
+        "politicalClear": true,
+        "alcoholPorkClear": true,
+        "sexualClear": true
+      }
+    },
+    "阳宅风水教学精华": {
+      "titleZh": "阳宅风水教学精华",
+      "titleAr": "أساسيات فنغ شوي للمنازل",
+      "titleEn": "Essentials of Feng Shui for Homes",
+      "descAr": "نص صيني تقليدي في فنغ شوي المنازل. المحتوى باللغة الصينية.",
+      "descEn": "A traditional Chinese text on feng shui for homes. Content is in Chinese.",
+      "categoryKey": "taoist",
+      "contentFlags": {
+        "religiousClear": false,
+        "politicalClear": true,
+        "alcoholPorkClear": true,
+        "sexualClear": true
+      }
     },
     "中草药彩色图谱": {
       "titleZh": "中草药彩色图谱（白金珍藏版）",

@@ -104,6 +104,8 @@ def apply_override(item: dict, override: dict) -> None:
         item["desc"]["ar"] = override["descAr"]
     if "descEn" in override:
         item["desc"]["en"] = override["descEn"]
+    if "contentFlags" in override:
+        item["contentFlags"].update(override["contentFlags"])
     for key in ("priceSar", "categoryKey"):
         if key in override:
             item[key] = override[key]
@@ -116,8 +118,8 @@ def main() -> int:
     parser.add_argument("--only", type=str, default=None)
     parser.add_argument("--force", action="store_true")
     parser.add_argument("--fresh", action="store_true", help="rebuild instead of merging existing catalog")
-    parser.add_argument("--width", type=int, default=900)
-    parser.add_argument("--quality", type=int, default=72)
+    parser.add_argument("--width", type=int, default=720)
+    parser.add_argument("--quality", type=int, default=62)
     args = parser.parse_args()
 
     root = args.root.resolve()
@@ -134,6 +136,9 @@ def main() -> int:
     bundles: list[dict] = curation.get("bundles", [])
     checkout_urls: dict[str, str] = curation.get("checkoutUrls", {})
     fallback_category = curation.get("fallbackCategory", "classics")
+    category_by_top_dir: dict[str, str] = curation.get("categoryByTopDir", {})
+    category_copy: dict[str, dict] = curation.get("categoryCopy", {})
+    content_flags_by_category: dict[str, dict] = curation.get("contentFlagsByCategory", {})
 
     PUBLIC_PREVIEW_DIR.mkdir(parents=True, exist_ok=True)
     PUBLIC_CATALOG.parent.mkdir(parents=True, exist_ok=True)
@@ -160,6 +165,17 @@ def main() -> int:
 
     for index, pdf_path in enumerate(pdfs, start=1):
         rel_path = str(pdf_path.relative_to(root))
+        top_dir = rel_path.split(os.sep)[0]
+        initial_category = category_by_top_dir.get(top_dir, fallback_category)
+        initial_flags = content_flags_by_category.get(
+            initial_category,
+            {
+                "religiousClear": True,
+                "politicalClear": True,
+                "alcoholPorkClear": True,
+                "sexualClear": True,
+            },
+        )
         item_id = stable_id(rel_path)
         title_zh = clean_title(pdf_path.name)
         item = {
@@ -168,7 +184,7 @@ def main() -> int:
             "status": "published",
             "title": {"zh": title_zh, "ar": "", "en": ""},
             "desc": {"ar": "", "en": ""},
-            "categoryKey": fallback_category,
+            "categoryKey": initial_category,
             "pageCount": 0,
             "previewPages": [],
             "cover": "",
@@ -180,18 +196,19 @@ def main() -> int:
             "memberIds": [],
             "bundleId": None,
             "checkoutUrl": "",
-            "contentFlags": {
-                "religiousClear": True,
-                "politicalClear": True,
-                "alcoholPorkClear": True,
-                "sexualClear": True,
-            },
+            "contentFlags": dict(initial_flags),
         }
 
         for override_key, override in item_overrides.items():
             if override_key in title_zh or override_key in rel_path:
                 apply_override(item, override)
                 break
+
+        category_copy_for_item = category_copy.get(item["categoryKey"], {})
+        if not item["desc"]["ar"] and category_copy_for_item.get("descAr"):
+            item["desc"]["ar"] = category_copy_for_item["descAr"]
+        if not item["desc"]["en"] and category_copy_for_item.get("descEn"):
+            item["desc"]["en"] = category_copy_for_item["descEn"]
 
         for checkout_key, checkout_url in checkout_urls.items():
             if (checkout_key in title_zh or checkout_key in rel_path) and checkout_url:
@@ -271,6 +288,16 @@ def main() -> int:
             items[member_id]["status"] = "bundle-member"
             items[member_id]["bundleId"] = bundle["id"]
         first = items[member_ids[0]]
+        bundle_category = bundle.get("categoryKey", fallback_category)
+        bundle_flags = content_flags_by_category.get(
+            bundle_category,
+            {
+                "religiousClear": True,
+                "politicalClear": True,
+                "alcoholPorkClear": True,
+                "sexualClear": True,
+            },
+        )
         bundle_items.append(
             {
                 "id": bundle["id"],
@@ -282,7 +309,7 @@ def main() -> int:
                     "en": bundle.get("titleEn", ""),
                 },
                 "desc": {"ar": bundle.get("descAr", ""), "en": bundle.get("descEn", "")},
-                "categoryKey": bundle.get("categoryKey", fallback_category),
+                "categoryKey": bundle_category,
                 "pageCount": sum(items[member_id]["pageCount"] for member_id in member_ids),
                 "previewPages": first["previewPages"],
                 "cover": first["cover"],
@@ -294,12 +321,7 @@ def main() -> int:
                 "memberIds": member_ids,
                 "bundleId": None,
                 "checkoutUrl": bundle.get("checkoutUrl", ""),
-                "contentFlags": {
-                    "religiousClear": True,
-                    "politicalClear": True,
-                    "alcoholPorkClear": True,
-                    "sexualClear": True,
-                },
+                "contentFlags": dict(bundle_flags),
             }
         )
 

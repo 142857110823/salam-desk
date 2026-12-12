@@ -44,5 +44,6 @@ export interface CatalogFile {
 export interface StoreConfig {
   donationQr: string
   donationReady: boolean
+  donationAccount: string
   contactEmail: string
 }

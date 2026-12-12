@@ -15,7 +15,7 @@ export default defineConfig({
         name: 'Salam Desk — مكتبة رقمية',
         short_name: 'Salam Desk',
         description:
-          'مكتبة رقمية لكلاسيكيات الطب الصيني التقليدي: تصفح، عاين ثلاث صفحات، وحمّل PDF بعد الدفع.',
+          'مكتبة رقمية للكتب والمخطوطات الصينية: تصفح، عاين ثلاث صفحات، وحمّل PDF بعد الدفع.',
         theme_color: '#f7f2e7',
         background_color: '#f7f2e7',
         display: 'standalone',
@@ -44,7 +44,7 @@ export default defineConfig({
         ],
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,svg,png,woff2}', 'catalog/**/cover.webp'],
+        globPatterns: ['**/*.{js,css,html,svg,png,woff2}'],
         navigateFallback: 'index.html',
         cleanupOutdatedCaches: true,
         runtimeCaching: [
@@ -54,7 +54,7 @@ export default defineConfig({
             options: {
               cacheName: 'catalog-previews',
               expiration: {
-                maxEntries: 160,
+                maxEntries: 300,
                 maxAgeSeconds: 60 * 60 * 24 * 30,
               },
             },

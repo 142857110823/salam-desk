@@ -39,6 +39,7 @@ export function BookPage() {
   const title = titleFor(book, lang)
   const subtitle = subtitleFor(book, lang)
   const description = descFor(book, lang)
+  const previewNote = book.previews.length >= 3 ? t.detail.previewNote : t.detail.previewShort
   const headingClass = rtl
     ? 'font-display-ar'
     : lang === 'en'
@@ -162,10 +163,18 @@ export function BookPage() {
                 <FileText size={17} className="text-store-brass" />
                 {t.detail.previewTitle}
               </h2>
-              <p className="text-[11px] text-store-ink/40">{t.detail.previewNote}</p>
+              <p className="text-[11px] text-store-ink/40">{previewNote}</p>
             </div>
 
-            <div className="mt-4 grid grid-cols-3 gap-3">
+            <div
+              className={`mt-4 grid gap-3 ${
+                book.previews.length === 1
+                  ? 'max-w-[220px] grid-cols-1'
+                  : book.previews.length === 2
+                    ? 'max-w-[440px] grid-cols-2'
+                    : 'grid-cols-3'
+              }`}
+            >
               {book.previews.map((src, index) => (
                 <button
                   key={src}

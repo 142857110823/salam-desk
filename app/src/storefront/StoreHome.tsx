@@ -20,6 +20,9 @@ import {
   totalPageCount,
 } from './catalog'
 import { useStoreLang } from './language-context'
+import { SupportModal } from './SupportModal'
+
+const PAGE_SIZE = 48
 
 function scrollToId(id: string) {
   document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
@@ -29,8 +32,13 @@ export function StoreHome() {
   const { lang, rtl, t } = useStoreLang()
   const [query, setQuery] = useState('')
   const [category, setCategory] = useState('all')
+  const [visibleCount, setVisibleCount] = useState(PAGE_SIZE)
+  const [supportOpen, setSupportOpen] = useState(false)
 
-  const heroBooks = books.slice(0, 3)
+  const heroBooks = useMemo(() => {
+    const featured = books.filter((book) => book.category.key === 'classics' && book.title.ar)
+    return (featured.length >= 3 ? featured : books).slice(0, 3)
+  }, [])
   const totalPages = totalPageCount()
 
   const filtered = useMemo(() => {
@@ -51,6 +59,24 @@ export function StoreHome() {
         .includes(needle)
     })
   }, [query, category])
+
+  const visible = filtered.slice(0, visibleCount)
+
+  const updateQuery = (value: string) => {
+    setQuery(value)
+    setVisibleCount(PAGE_SIZE)
+  }
+
+  const updateCategory = (key: string) => {
+    setCategory(key)
+    setVisibleCount(PAGE_SIZE)
+  }
+
+  const clearFilters = () => {
+    setQuery('')
+    setCategory('all')
+    setVisibleCount(PAGE_SIZE)
+  }
 
   return (
     <>
@@ -161,7 +187,7 @@ export function StoreHome() {
             <input
               type="search"
               value={query}
-              onChange={(event) => setQuery(event.target.value)}
+              onChange={(event) => updateQuery(event.target.value)}
               placeholder={t.library.search}
               className="w-full bg-transparent text-[14px] text-store-ink outline-none placeholder:text-store-ink/35"
             />
@@ -171,7 +197,7 @@ export function StoreHome() {
         <div id="categories" className="mt-7 flex snap-x gap-2 overflow-x-auto pb-2 scroll-mt-24">
           <button
             type="button"
-            onClick={() => setCategory('all')}
+            onClick={() => updateCategory('all')}
             className={`store-chip ${category === 'all' ? 'is-active' : ''}`}
           >
             {t.library.all}
@@ -181,7 +207,7 @@ export function StoreHome() {
             <button
               key={item.key}
               type="button"
-              onClick={() => setCategory(item.key)}
+              onClick={() => updateCategory(item.key)}
               className={`store-chip ${category === item.key ? 'is-active' : ''}`}
             >
               {lang === 'ar' ? item.ar : lang === 'en' ? item.en : item.zh}
@@ -197,10 +223,7 @@ export function StoreHome() {
           {query || category !== 'all' ? (
             <button
               type="button"
-              onClick={() => {
-                setQuery('')
-                setCategory('all')
-              }}
+              onClick={clearFilters}
               className="text-[12px] font-medium text-store-palm underline decoration-store-brass/50 underline-offset-4"
             >
               {t.library.clear}
@@ -209,23 +232,34 @@ export function StoreHome() {
         </div>
 
         {filtered.length ? (
-          <div className="mt-8 grid grid-cols-2 gap-x-4 gap-y-8 sm:gap-x-6 sm:gap-y-10 lg:grid-cols-3 xl:grid-cols-4">
-            {filtered.map((book) => (
-              <BookCard key={book.id} book={book} />
-            ))}
-          </div>
+          <>
+            <div className="mt-8 grid grid-cols-2 gap-x-4 gap-y-8 sm:gap-x-6 sm:gap-y-10 lg:grid-cols-3 xl:grid-cols-4">
+              {visible.map((book) => (
+                <BookCard key={book.id} book={book} />
+              ))}
+            </div>
+            {visible.length < filtered.length ? (
+              <div className="mt-10 flex flex-col items-center gap-2">
+                <p className="text-[11px] text-store-ink/40">
+                  {t.library.showing
+                    .replace('{shown}', String(visible.length))
+                    .replace('{total}', String(filtered.length))}
+                </p>
+                <button
+                  type="button"
+                  onClick={() => setVisibleCount((count) => count + PAGE_SIZE)}
+                  className="store-btn-ghost"
+                >
+                  {t.library.loadMore}
+                </button>
+              </div>
+            ) : null}
+          </>
         ) : (
           <div className="store-empty">
             <p className="text-[18px] font-semibold text-store-ink">{t.library.emptyTitle}</p>
             <p className="mt-2 text-[13px] text-store-ink/50">{t.library.emptyBody}</p>
-            <button
-              type="button"
-              onClick={() => {
-                setQuery('')
-                setCategory('all')
-              }}
-              className="store-btn-ghost mt-5"
-            >
+            <button type="button" onClick={clearFilters} className="store-btn-ghost mt-5">
               {t.library.clear}
             </button>
           </div>
@@ -308,6 +342,7 @@ export function StoreHome() {
             <p className="mt-4 rounded-xl border border-store-brass/30 bg-store-brass-soft/50 px-4 py-3 text-[12px] leading-6 text-[#6d4a12]">
               {t.about.languageNote}
             </p>
+            <p className="mt-3 text-[11px] leading-6 text-store-ink/45">{t.about.neutralNote}</p>
           </div>
 
           <div id="donation" className="store-panel scroll-mt-24">
@@ -317,26 +352,43 @@ export function StoreHome() {
             </span>
             <p className="mt-3 text-[14px] leading-8 text-store-ink/60">{t.donation.body}</p>
             <div className="mt-5 flex items-center gap-4">
-              <div className="relative h-[120px] w-[120px] shrink-0 overflow-hidden rounded-xl border border-store-line bg-store-cream">
+              <button
+                type="button"
+                onClick={() => setSupportOpen(true)}
+                className="relative h-[150px] w-[102px] shrink-0 overflow-hidden rounded-xl border border-store-line bg-white transition-colors hover:border-store-brass"
+              >
                 <img
                   src={assetUrl(config.donationQr)}
-                  alt={config.donationReady ? t.donation.title : t.donation.pending}
+                  alt="Alipay"
                   className="h-full w-full object-cover"
                   loading="lazy"
                 />
-              </div>
+              </button>
               <div>
                 <p className="text-[13px] font-semibold text-store-ink">
-                  {config.donationReady ? t.donation.title : t.donation.pending}
+                  {config.donationReady ? (
+                    <>
+                      {t.donation.accountLabel}: <bdi>{config.donationAccount}</bdi>
+                    </>
+                  ) : (
+                    t.donation.pending
+                  )}
                 </p>
-                {config.donationReady ? null : (
-                  <p className="mt-1.5 text-[12px] leading-6 text-store-ink/45">{t.donation.note}</p>
-                )}
+                <p className="mt-1.5 text-[12px] leading-6 text-store-ink/45">{t.donation.note}</p>
+                <button
+                  type="button"
+                  onClick={() => setSupportOpen(true)}
+                  className="mt-2 text-[12px] font-semibold text-store-palm underline decoration-store-brass/50 underline-offset-4"
+                >
+                  {t.donation.open}
+                </button>
               </div>
             </div>
           </div>
         </div>
       </section>
+
+      {supportOpen ? <SupportModal onClose={() => setSupportOpen(false)} /> : null}
     </>
   )
 }

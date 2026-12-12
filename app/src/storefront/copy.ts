@@ -3,6 +3,7 @@ import type { StoreLang } from './types'
 export interface StoreCopy {
   brand: string
   brandLatin: string
+  disclaimer: string
   navLibrary: string
   navCategories: string
   navAbout: string
@@ -27,6 +28,8 @@ export interface StoreCopy {
     emptyTitle: string
     emptyBody: string
     clear: string
+    loadMore: string
+    showing: string
   }
   card: {
     preview: string
@@ -49,6 +52,7 @@ export interface StoreCopy {
     paymentPendingNote: string
     previewTitle: string
     previewNote: string
+    previewShort: string
     languageNote: string
     bundleContents: string
     related: string
@@ -77,12 +81,23 @@ export interface StoreCopy {
     title: string
     body: string
     languageNote: string
+    neutralNote: string
   }
   donation: {
     title: string
     body: string
     pending: string
     note: string
+    accountLabel: string
+    scanHint: string
+    open: string
+  }
+  support: {
+    title: string
+    line: string
+    accountLabel: string
+    scanHint: string
+    close: string
   }
   footer: {
     tagline: string
@@ -117,6 +132,8 @@ export interface StoreCopy {
 const ar: StoreCopy = {
   brand: 'سلام ديسك',
   brandLatin: 'Salam Desk',
+  disclaimer:
+    'إخلاء المسؤولية: مواد صينية أصلية للاطلاع والبحث فقط، ولا تُعد نصيحة طبية أو قانونية أو دينية.',
   navLibrary: 'المكتبة',
   navCategories: 'التصنيفات',
   navAbout: 'عن المكتبة',
@@ -124,9 +141,9 @@ const ar: StoreCopy = {
   languageLabel: 'اللغة',
   hero: {
     eyebrow: 'مكتبة رقمية · نسخ مصوّرة',
-    title: 'كلاسيكيات صينية، بين يديك.',
+    title: 'مكتبة صينية رقمية.',
     subtitle:
-      'مجموعة مختارة من كلاسيكيات الطب الصيني التقليدي، مصوّرة من نسخ أصلية وتُسلَّم كملف PDF بعد إتمام الدفع.',
+      'مجموعة واسعة من الكتب والمخطوطات الصينية المصورة، من الطب التقليدي إلى الدراسات الثقافية والتاريخية. تُسلَّم كملفات PDF بعد الدفع.',
     ctaPrimary: 'تصفّح المكتبة',
     ctaSecondary: 'كيف يعمل المتجر؟',
     statBooks: 'كتابًا',
@@ -142,6 +159,8 @@ const ar: StoreCopy = {
     emptyTitle: 'لا توجد نتائج',
     emptyBody: 'جرّب كلمة بحث أخرى أو اختر تصنيفًا مختلفًا.',
     clear: 'مسح البحث',
+    loadMore: 'عرض المزيد',
+    showing: 'عرض {shown} من {total}',
   },
   card: {
     preview: 'معاينة',
@@ -164,6 +183,7 @@ const ar: StoreCopy = {
     paymentPendingNote: 'لم تُفعّل بوابة الدفع بعد. سيظهر زر الشراء فور ربط قناة الدفع.',
     previewTitle: 'معاينة من داخل الكتاب',
     previewNote: 'ثلاث صفحات من منتصف الكتاب، كما هي في النسخة الأصلية.',
+    previewShort: 'الصفحات المتاحة من الكتاب، كما هي في النسخة الأصلية.',
     languageNote: 'هذه نسخة صينية أصلية ممسوحة ضوئيًا، وليست ترجمة عربية.',
     bundleContents: 'محتويات المجموعة',
     related: 'كتب أخرى من نفس التصنيف',
@@ -190,17 +210,29 @@ const ar: StoreCopy = {
   },
   about: {
     title: 'عن المكتبة',
-    body: 'مكتبة رقمية صغيرة تجمع نسخًا مصوّرة من كلاسيكيات الطب الصيني التقليدي. كل كتاب يُسلَّم كملف PDF كما هو في نسخته الأصلية.',
+    body: 'مكتبة رقمية تضم نسخًا مصورة من كتب ومخطوطات صينية في الطب والثقافة والتاريخ. كل كتاب يُسلَّم كملف PDF كما هو في نسخته الأصلية.',
     languageNote: 'محتوى الكتب باللغة الصينية؛ هذه نسخ أصلية وليست ترجمات.',
+    neutralNote:
+      'المعروض مواد تاريخية وثقافية تُعرض كما وردت في الأصل، ولا يمثل دعوة إلى ممارسة دينية أو طبية.',
   },
   donation: {
     title: 'ادعم المكتبة',
-    body: 'إن أحببت المحتوى، يمكنك دعم استمرار المكتبة بمساهمة رمزية.',
-    pending: 'رمز QR قيد التجهيز',
-    note: 'سيُستبدل هذا الرمز برمز الاستلام الفعلي عند توفره.',
+    body: 'أي دعم بسيط هو لطف كبير.',
+    pending: 'رمز Alipay قيد التجهيز',
+    note: 'امسح رمز Alipay للمساهمة.',
+    accountLabel: 'اسم الحساب',
+    scanHint: 'افتح تطبيق Alipay ثم امسح الرمز.',
+    open: 'عرض رمز الدعم',
+  },
+  support: {
+    title: 'ادعم المكتبة',
+    line: 'أي دعم بسيط هو لطف كبير.',
+    accountLabel: 'اسم الحساب',
+    scanHint: 'افتح تطبيق Alipay ثم امسح الرمز.',
+    close: 'إغلاق',
   },
   footer: {
-    tagline: 'مكتبة رقمية للكلاسيكيات الصينية.',
+    tagline: 'مكتبة رقمية للكتب والمخطوطات الصينية.',
     privacy: 'الخصوصية',
     terms: 'الشروط',
     aiNote: 'صيغت النصوص العربية بمساعدة الذكاء الاصطناعي.',
@@ -230,6 +262,7 @@ const ar: StoreCopy = {
       'يبدأ التسليم فور تأكيد الدفع، ويُتاح رابط التحميل للطلب نفسه.',
       'محتوى الكتب باللغة الصينية كما ورد في النسخ الأصلية، وليس ترجمة عربية.',
       'لا يجوز إعادة بيع الملفات أو نسخها أو توزيعها دون إذن.',
+      'المعروض مواد ثقافية وتاريخية، ولا يمثل دعوة إلى ممارسة دينية أو طبية.',
       'تُعالج طلبات الاسترداد وفق سياسة مزود الدفع، وبما لا يخالف الأنظمة المعمول بها.',
       'لم تُفعّل بوابة الدفع بعد، ولا تشكل الصفحات الحالية عرضًا ملزمًا للبيع.',
     ],
@@ -245,6 +278,8 @@ const ar: StoreCopy = {
 const en: StoreCopy = {
   brand: 'Salam Desk',
   brandLatin: 'Salam Desk',
+  disclaimer:
+    'Disclaimer: Original Chinese scans for reference and research only; not medical, legal, or religious advice.',
   navLibrary: 'Library',
   navCategories: 'Categories',
   navAbout: 'About',
@@ -252,9 +287,9 @@ const en: StoreCopy = {
   languageLabel: 'Language',
   hero: {
     eyebrow: 'Digital library · Original scans',
-    title: 'Chinese classics, in your hands.',
+    title: 'A Chinese digital library.',
     subtitle:
-      'A curated collection of traditional Chinese medicine classics, scanned from original editions and delivered as PDF after payment.',
+      'A wide collection of scanned Chinese books and manuscripts, from traditional medicine to cultural and historical studies. Delivered as PDF after payment.',
     ctaPrimary: 'Browse the library',
     ctaSecondary: 'How it works',
     statBooks: 'books',
@@ -270,6 +305,8 @@ const en: StoreCopy = {
     emptyTitle: 'No results',
     emptyBody: 'Try a different keyword or category.',
     clear: 'Clear search',
+    loadMore: 'Show more',
+    showing: 'Showing {shown} of {total}',
   },
   card: {
     preview: 'Preview',
@@ -292,6 +329,7 @@ const en: StoreCopy = {
     paymentPendingNote: 'Checkout is not connected yet. The buy button will appear once a payment channel is live.',
     previewTitle: 'Inside the book',
     previewNote: 'Three pages from the middle of the book, exactly as scanned.',
+    previewShort: 'The available pages from the book, exactly as scanned.',
     languageNote: 'This is an original Chinese scan, not an Arabic translation.',
     bundleContents: 'Included in this set',
     related: 'More in this category',
@@ -318,17 +356,29 @@ const en: StoreCopy = {
   },
   about: {
     title: 'About the library',
-    body: 'A small digital library of scanned Chinese medical classics. Every book is delivered as a PDF exactly as it appears in its original edition.',
+    body: 'A digital library of scanned Chinese books and manuscripts in medicine, culture, and history. Every book is delivered as a PDF exactly as it appears in its original edition.',
     languageNote: 'The books are in Chinese. These are original scans, not Arabic translations.',
+    neutralNote:
+      'The materials are historical and cultural documents presented as they were written; they are not an invitation to religious or medical practice.',
   },
   donation: {
     title: 'Support the library',
-    body: 'If you enjoy the collection, you can support it with a small contribution.',
-    pending: 'QR code coming soon',
-    note: 'This placeholder will be replaced with the real receiving code.',
+    body: 'Any little support is a great kindness.',
+    pending: 'Alipay QR coming soon',
+    note: 'Scan the Alipay code to contribute.',
+    accountLabel: 'Account name',
+    scanHint: 'Open the Alipay app and scan the code.',
+    open: 'View support QR',
+  },
+  support: {
+    title: 'Support the library',
+    line: 'Any little support is a great kindness.',
+    accountLabel: 'Account name',
+    scanHint: 'Open the Alipay app and scan the code.',
+    close: 'Close',
   },
   footer: {
-    tagline: 'A digital library of Chinese classics.',
+    tagline: 'A digital library of Chinese books and manuscripts.',
     privacy: 'Privacy',
     terms: 'Terms',
     aiNote: 'Arabic copy was drafted with AI assistance.',
@@ -358,6 +408,7 @@ const en: StoreCopy = {
       'Delivery starts after payment is confirmed, and the download link is issued for that order.',
       'Book content is in Chinese as captured in the original editions; it is not an Arabic translation.',
       'Files may not be resold, copied, or redistributed without permission.',
+      'The materials are cultural and historical content, not an invitation to religious or medical practice.',
       'Refund requests are handled under the payment provider policy and applicable law.',
       'Checkout is not connected yet, and the current pages are not a binding offer for sale.',
     ],
@@ -373,6 +424,7 @@ const en: StoreCopy = {
 const zh: StoreCopy = {
   brand: 'Salam Desk',
   brandLatin: 'Salam Desk',
+  disclaimer: '免责声明：中文原版扫描资料，仅供研究与参考；不构成医疗、法律或宗教建议。',
   navLibrary: '书架',
   navCategories: '分类',
   navAbout: '关于',
@@ -380,8 +432,8 @@ const zh: StoreCopy = {
   languageLabel: '语言',
   hero: {
     eyebrow: '数字书架 · 原版扫描',
-    title: '中国古籍，触手可及。',
-    subtitle: '精选中医经典原版扫描本，付款后以 PDF 形式即时交付。',
+    title: '中文数字书架。',
+    subtitle: '收录中医、文化、历史等中文原版扫描书与手稿，付款后以 PDF 形式交付。',
     ctaPrimary: '浏览书架',
     ctaSecondary: '如何购买',
     statBooks: '本书',
@@ -397,6 +449,8 @@ const zh: StoreCopy = {
     emptyTitle: '没有结果',
     emptyBody: '换一个关键词或分类试试。',
     clear: '清除搜索',
+    loadMore: '加载更多',
+    showing: '已显示 {shown} / {total}',
   },
   card: {
     preview: '预览',
@@ -419,6 +473,7 @@ const zh: StoreCopy = {
     paymentPendingNote: '支付尚未接通；接通后购买按钮会自动出现。',
     previewTitle: '书内预览',
     previewNote: '取自书本中部的三页，与原扫描件一致。',
+    previewShort: '书中可用页面，与原扫描件一致。',
     languageNote: '本书为中文原版扫描件，不是阿拉伯语译本。',
     bundleContents: '套装包含',
     related: '同类书籍',
@@ -445,17 +500,28 @@ const zh: StoreCopy = {
   },
   about: {
     title: '关于书架',
-    body: '一个小型数字书架，收录中医经典的原版扫描件。每本书都以 PDF 形式交付，内容与原版一致。',
+    body: '一个数字书架，收录中医、文化与历史类中文原版扫描书与手稿。每本书都以 PDF 形式交付，内容与原版一致。',
     languageNote: '书籍内容为中文，是原版扫描件，不是阿拉伯语译本。',
+    neutralNote: '展示内容为历史与文化资料，按原貌呈现，不构成宗教或医疗实践指引。',
   },
   donation: {
     title: '支持书架',
-    body: '如果这些内容对你有帮助，可以用一点心意支持书架继续更新。',
-    pending: '收款二维码配置中',
-    note: '这个占位图会在拿到真实收款码后替换。',
+    body: '任何一点资助都是莫大的善意。',
+    pending: 'Alipay 收款码配置中',
+    note: '打开支付宝扫一扫即可支持。',
+    accountLabel: '收款账号',
+    scanHint: '打开支付宝 App，扫描二维码。',
+    open: '查看收款码',
+  },
+  support: {
+    title: '支持书架',
+    line: '任何一点资助都是莫大的善意。',
+    accountLabel: '收款账号',
+    scanHint: '打开支付宝 App，扫描二维码。',
+    close: '关闭',
   },
   footer: {
-    tagline: '中国古籍数字书架。',
+    tagline: '中文书籍与手稿数字书架。',
     privacy: '隐私政策',
     terms: '服务条款',
     aiNote: '阿语文案为 AI 起草。',
@@ -485,6 +551,7 @@ const zh: StoreCopy = {
       '付款确认后开始交付，下载链接仅对当次订单签发。',
       '书籍内容为中文原版扫描件，不是阿拉伯语译本。',
       '未经许可不得转售、复制或分发文件。',
+      '展示内容为文化与历史资料，不构成宗教或医疗实践指引。',
       '退款按支付平台政策及适用法律处理。',
       '支付尚未接通，当前页面不构成有约束力的销售要约。',
     ],

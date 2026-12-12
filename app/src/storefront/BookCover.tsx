@@ -1,5 +1,5 @@
 import clsx from 'clsx'
-import { assetUrl, categoryFor, subtitleFor, titleFor } from './catalog'
+import { assetUrl, categoryFor, coverTitleFor, subtitleFor } from './catalog'
 import type { StoreBook, StoreLang } from './types'
 
 interface BookCoverProps {
@@ -10,18 +10,21 @@ interface BookCoverProps {
 }
 
 export function BookCover({ book, lang, className, eager = false }: BookCoverProps) {
-  const title = titleFor(book, lang)
+  const title = coverTitleFor(book, lang)
   const subtitle = subtitleFor(book, lang)
+  const plain = book.pageCount <= 2
 
   return (
-    <div className={clsx('book-cover', className)}>
-      <img
-        src={assetUrl(book.cover)}
-        alt=""
-        loading={eager ? 'eager' : 'lazy'}
-        decoding="async"
-        className="book-cover-scan"
-      />
+    <div className={clsx('book-cover', plain && 'book-cover--plain', className)}>
+      {plain ? null : (
+        <img
+          src={assetUrl(book.cover)}
+          alt=""
+          loading={eager ? 'eager' : 'lazy'}
+          decoding="async"
+          className="book-cover-scan"
+        />
+      )}
       <div className="book-cover-veil" aria-hidden="true" />
       <div className="book-cover-frame">
         <div className="flex items-center justify-between gap-2">

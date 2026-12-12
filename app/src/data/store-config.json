@@ -1,5 +1,6 @@
 {
-  "donationQr": "donate-qr-placeholder.svg",
-  "donationReady": false,
+  "donationQr": "donate-alipay.jpg",
+  "donationReady": true,
+  "donationAccount": "无念 (**辉)",
   "contactEmail": ""
 }
