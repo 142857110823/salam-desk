@@ -45,7 +45,18 @@ interface CheckoutModalProps {
 
 export function CheckoutModal({ book, members, onClose }: CheckoutModalProps) {
   const { lang, t } = useStoreLang()
-  const [orderCode] = useState(createOrderCode)
+  const [orderCode] = useState(() => {
+    const key = `salam-order-${book.id}`
+    try {
+      const existing = window.sessionStorage.getItem(key)
+      if (existing) return existing
+      const code = createOrderCode()
+      window.sessionStorage.setItem(key, code)
+      return code
+    } catch {
+      return createOrderCode()
+    }
+  })
   const [revealed, setRevealed] = useState(false)
   const [copied, setCopied] = useState(false)
   const closeRef = useRef<HTMLButtonElement>(null)
