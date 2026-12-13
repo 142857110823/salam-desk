@@ -108,7 +108,6 @@ export interface StoreCopy {
     copy: string
     copied: string
     paid: string
-    honesty: string
     download: string
     downloadPending: string
     bundleNote: string
@@ -256,7 +255,6 @@ const ar: StoreCopy = {
     copy: 'نسخ',
     copied: 'تم النسخ',
     paid: 'لقد دفعت — اعرض التنزيل',
-    honesty: 'لا يمكن للموقع التحقق من التحويل تلقائيًا؛ فتح التنزيل يعني أنك أكملت الدفع.',
     download: 'تنزيل PDF',
     downloadPending: 'رابط التنزيل غير متوفر بعد.',
     bundleNote: 'هذه المجموعة تضم ملفين؛ نزّل كل ملف على حدة.',
@@ -418,7 +416,6 @@ const en: StoreCopy = {
     copy: 'Copy',
     copied: 'Copied',
     paid: 'I have paid — show download',
-    honesty: 'This site cannot verify the transfer automatically; opening the download means you have paid.',
     download: 'Download PDF',
     downloadPending: 'The download link is not available yet.',
     bundleNote: 'This set contains two files; download each file separately.',
@@ -577,7 +574,6 @@ const zh: StoreCopy = {
     copy: '复制',
     copied: '已复制',
     paid: '我已完成付款，显示下载',
-    honesty: '本站无法自动核对到账；打开下载即视为你已完成付款。',
     download: '下载 PDF',
     downloadPending: '下载链接暂未配置。',
     bundleNote: '本套装包含两个文件，请分别下载。',

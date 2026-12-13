@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>清理旧版本缓存</title>
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        background: #f7f2e7;
+        color: #1a2a23;
+        font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      }
+      main {
+        max-width: 460px;
+        padding: 32px;
+        text-align: center;
+        line-height: 1.9;
+      }
+      h1 {
+        margin: 0 0 12px;
+        font-size: 20px;
+      }
+      p {
+        margin: 0;
+        color: #55605a;
+        font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>正在清理旧版本缓存…</h1>
+      <p>完成后会自动打开最新商城。如果 5 秒内没有跳转，请手动刷新。</p>
+    </main>
+    <script>
+      ;(async function () {
+        try {
+          var regs = await navigator.serviceWorker.getRegistrations()
+          await Promise.all(regs.map(function (reg) { return reg.unregister() }))
+          var keys = await caches.keys()
+          await Promise.all(keys.map(function (key) { return caches.delete(key) }))
+        } catch (error) {
+          // ignore and continue to the store
+        }
+        location.replace('./?v=' + Date.now())
+      })()
+    </script>
+  </body>
+</html>

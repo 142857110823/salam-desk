@@ -180,7 +180,6 @@ export function CheckoutModal({ book, members, onClose }: CheckoutModalProps) {
 
         {revealed ? (
           <div className="mt-4 rounded-xl border border-store-line bg-white p-3">
-            <p className="text-[11px] leading-5 text-store-ink/55">{t.checkout.honesty}</p>
             {book.kind === 'bundle' ? (
               <p className="mt-2 text-[11px] leading-5 text-store-ink/45">{t.checkout.bundleNote}</p>
             ) : null}
@@ -241,7 +240,6 @@ export function CheckoutModal({ book, members, onClose }: CheckoutModalProps) {
               <CheckCircle2 size={16} />
               {t.checkout.paid}
             </button>
-            <p className="mt-2 text-center text-[10px] leading-5 text-store-ink/40">{t.checkout.honesty}</p>
           </>
         )}
       </div>
