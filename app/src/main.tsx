@@ -3,8 +3,14 @@ import { createRoot } from 'react-dom/client'
 import './index.css'
 import App from './App'
 import { seedIfEmpty } from './db/seed'
+import { syncBuildVersion } from './version-check'
 
 async function bootstrap() {
+  await Promise.race([
+    syncBuildVersion(),
+    new Promise((resolve) => window.setTimeout(resolve, 1500)),
+  ])
+
   try {
     await seedIfEmpty()
   } catch (error) {
